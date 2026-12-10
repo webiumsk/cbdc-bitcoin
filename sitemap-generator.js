@@ -1,6 +1,6 @@
 // generate-sitemap.js
 // Automatic sitemap generator for cbdc.icu
-// Languages: EN (default), SK, ES, HU
+// Languages: EN (default), SK, ES, DE (must match src/router/index.js)
 
 import fs from "fs";
 import { fileURLToPath } from "url";
@@ -11,18 +11,8 @@ const __dirname = dirname(__filename);
 
 const baseUrl = "https://cbdc.icu";
 const currentDate = new Date().toISOString().split("T")[0];
-const languages = ["en", "sk", "es", "hu"];
+const languages = ["en", "sk", "es", "de"];
 const defaultLang = "en";
-
-// Import CBDC data
-let cbdcData;
-try {
-  const dataPath = join(__dirname, "public/cbdc-data.json");
-  cbdcData = JSON.parse(fs.readFileSync(dataPath, "utf-8"));
-} catch (err) {
-  console.warn("⚠️  CBDC data not found, generating basic sitemap");
-  cbdcData = { countries: [] };
-}
 
 function getUrlForLang(path, lang) {
   if (lang === defaultLang) {
@@ -64,23 +54,8 @@ function generateSitemap() {
     xml += "  </url>\n\n";
   });
 
-  // Country detail pages (if they exist)
-  if (cbdcData.countries && cbdcData.countries.length > 0) {
-    cbdcData.countries.forEach((country) => {
-      languages.forEach((lang) => {
-        const path = `/country/${country.id}`;
-        const url = getUrlForLang(path, lang);
-
-        xml += "  <url>\n";
-        xml += `    <loc>${url}</loc>\n`;
-        xml += `    <lastmod>${currentDate}</lastmod>\n`;
-        xml += "    <changefreq>monthly</changefreq>\n";
-        xml += "    <priority>0.8</priority>\n";
-        xml += generateLanguageAlternates(path);
-        xml += "  </url>\n\n";
-      });
-    });
-  }
+  // Country detail pages are not listed: the router has no /country/:id route yet.
+  // Add them back here once those pages exist, otherwise the sitemap points to empty URLs.
 
   // Static pages (optional)
   /*const staticPages = [

@@ -2,6 +2,11 @@
   <div class="section hero">
     <h1>{{ t('hero.title') }}</h1>
     <h2 class="subtitle">{{ t('hero.subtitle') }}</h2>
+    <a href="#timeline" class="hero-update" @click.prevent="goToTimeline">
+      <span class="hero-update-date">🚨 {{ t('hero.update.date') }}</span>
+      <span class="hero-update-text">{{ t('hero.update.text') }}</span>
+      <span class="hero-update-link">{{ t('hero.update.link') }} ↓</span>
+    </a>
     
     <div class="vs">⚔️</div>
     
@@ -26,4 +31,8 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 const { t } = useI18n()
+
+const goToTimeline = () => {
+  document.getElementById('timeline')?.scrollIntoView({ behavior: 'smooth' })
+}
 </script>

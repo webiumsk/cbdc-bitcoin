@@ -25,30 +25,60 @@
         "Súkromie",
         "Finančná sloboda"
       ]
+    },
+    "update": {
+      "date": "10. 12. 2026",
+      "text": "Parlament a Rada EÚ sa predbežne dohodli na digitálnom eure. Zostáva už len formálne hlasovanie.",
+      "link": "Pozri časovú os"
     }
   },
   "timeline": {
     "title": "ČO SA DEJE",
+    "now": "TU SME",
+    "asOf": "Stav k 10. 12. 2026",
+    "sources": "Zdroje",
+    "sourceCouncil": "Rada EÚ",
+    "sourceParliament": "Európsky parlament",
     "items": [
       {
-        "date": "2023-2025",
-        "title": "Prípravná fáza",
+        "date": "Jún 2023",
+        "title": "Návrh Európskej komisie",
+        "description": "Komisia predkladá návrh nariadenia o digitálnom eure. Oficiálne \"len možnosť\"."
+      },
+      {
+        "date": "2023 – 2025",
+        "title": "Prípravná fáza ECB",
         "description": "ECB testuje technológiu digitálneho eura. Oficiálne \"len výskum\"."
       },
       {
-        "date": "2026-2027",
-        "title": "Politické rozhodnutie",
-        "description": "Hlasovanie o zavedení. Lobbing, propaganda, \"národná bezpečnosť\"."
+        "date": "19. 12. 2025",
+        "title": "Rada EÚ schvaľuje pozíciu",
+        "description": "Členské štáty sa zhodli na mandáte na rokovania s Parlamentom."
       },
       {
-        "date": "2028-2030",
+        "date": "Júl 2026",
+        "title": "Parlament hovorí áno",
+        "description": "Europarlament 9. 7. prijal svoju pozíciu, 13. 7. sa začali trialógy."
+      },
+      {
+        "date": "10. 12. 2026",
+        "title": "Predbežná dohoda",
+        "description": "Parlament a Rada sa dohodli na pravidlách digitálneho eura. Zostáva už len formálne hlasovanie oboch inštitúcií."
+      },
+      {
+        "date": "2027",
+        "title": "Schválenie a pilot",
+        "description": "Záverečné hlasovania. ECB plánuje 12-mesačný pilot od druhej polovice roka."
+      },
+      {
+        "date": "2029+",
         "title": "Spustenie CBDC",
-        "description": "Digitálne euro spustené. Najskôr \"dobrovoľné\", potom povinné."
+        "description": "Po rozhodnutí ECB a najmenej 24 mesiacoch príprav. Najskôr \"dobrovoľné\", potom povinné."
       },
       {
         "date": "2030+",
         "title": "Koniec hotovosti",
-        "description": "Postupné vytláčanie fyzických peňazí. Totálna digitálna kontrola."
+        "description": "Dnes sľubujú ochranu hotovosti. Sľub nie je záruka. Postupné vytláčanie fyzických peňazí, totálna digitálna kontrola."
       }
     ]
   },
@@ -87,26 +117,39 @@
   },
   "threats": {
     "title": "4 HROZBY CBDC",
+    "promiseLabel": "Dnes sľubujú",
+    "realityLabel": "Prečo to nestačí",
+    "note": "Sľub dnešných politikov nie je záruka do budúcna. Pravidlá CBDC určuje ten, kto ju vydáva, a môže ich zmeniť.",
+    "sources": "Zdroje",
+    "sourceProposal": "Návrh nariadenia (EUR-Lex)",
     "items": [
       {
         "number": "01",
         "title": "Koniec súkromia",
-        "description": "ECB uvidí každú kávu, každý dar, každý nákup. Totálne sledovanie finančného života."
+        "description": "ECB uvidí každú kávu, každý dar, každý nákup. Totálne sledovanie finančného života.",
+        "promise": "ECB nemá mať prístup k identite používateľov a offline platby majú byť súkromné ako hotovosť.",
+        "reality": "Online platby idú cez účet u poskytovateľa, prepojený s tvojím bankovým účtom. Kto smie dáta vidieť, určuje nariadenie. A nariadenie sa dá zmeniť."
       },
       {
         "number": "02",
         "title": "Programovateľné peniaze",
-        "description": "Peniaze, ktoré expirujú. Kategórie produktov, ktoré nemôžeš kúpiť. Geografické obmedzenia. Sociálny kredit."
+        "description": "Peniaze, ktoré expirujú. Kategórie produktov, ktoré nemôžeš kúpiť. Geografické obmedzenia. Sociálny kredit.",
+        "promise": "Návrh nariadenia hovorí, že digitálne euro nebude programovateľné peniaze.",
+        "reality": "Podmienené platby však umožňovať má. A limit držby už v pravidlách je: určuje ho ECB, strop sa môže meniť každé dva roky a firmám môže dať nulu."
       },
       {
         "number": "03",
         "title": "Politická kontrola",
-        "description": "Protestuješ? Konto zamrazené. Kritizuješ? Platby blokované. Dissident? Finančne mŕtvy."
+        "description": "Protestuješ? Konto zamrazené. Kritizuješ? Platby blokované. Dissident? Finančne mŕtvy.",
+        "promise": "Prístup pre každého a bezplatné základné služby.",
+        "reality": "Digitálne euro držíš na účte u poskytovateľa, nie vo vlastných kľúčoch. Kto spravuje účet, môže ho na pokyn zablokovať."
       },
       {
         "number": "04",
         "title": "Eliminovanie hotovosti",
-        "description": "Najskôr \"doplnok\", potom \"preferované\", nakoniec jediná možnosť. Hotovosť zmizne z obehu."
+        "description": "Najskôr \"doplnok\", potom \"preferované\", nakoniec jediná možnosť. Hotovosť zmizne z obehu.",
+        "promise": "Súčasťou balíka je pravidlo, že obchodníci nesmú odmietať hotovosť.",
+        "reality": "Ten istý balík ukladá väčšine obchodníkov povinnosť prijímať digitálne euro. Hotovosť chráni nariadenie a ďalšie nariadenie jej ochranu môže zrušiť."
       }
     ]
   },
@@ -156,12 +199,12 @@
       {
         "number": "KROK 2",
         "title": "Kúp malú sumu (testovanie)",
-        "description": "50-100 € na overenie procesu. Ideálne v Bitcoinmate - nenakupuj na burze (kvôli KYC)."
+        "description": "50-100 € na overenie procesu. Ideálne P2P, bez KYC. Príď na <a href='https://www.dvadsatjeden.org' target='_blank' rel='noopener'>meetup Dvadsaťjeden</a> vo svojom okolí."
       },
       {
         "number": "KROK 3",
         "title": "Kúp hardware wallet",
-        "description": "Trezor, Coldcard (50-150 €). Nikdy nenechávaj Bitcoin na burze. \"Not your keys, not your coins.\""
+        "description": "<a href='https://trezor.io' target='_blank' rel='noopener'>Trezor</a> (50-150 €). Nikdy nenechávaj Bitcoin na burze, ideálne tam ani nenakupuj. \"Not your keys, not your coins.\""
       },
       {
         "number": "KROK 4",
@@ -171,7 +214,7 @@
       {
         "number": "KROK 5",
         "title": "DCA stratégia",
-        "description": "Dollar Cost Averaging. Kúp pravidelne malú sumu (50 € týždenne). Drž dlhodobo (5+ rokov). HODL."
+        "description": "Dollar Cost Averaging. Kúp pravidelne malú sumu (50 € týždenne). Drž dlhodobo (5+ rokov). HODL. Pozri <a href='https://dca.dvadsatjeden.org' target='_blank' rel='noopener'>dca.dvadsatjeden.org</a>."
       },
       {
         "number": "KROK 6",
@@ -191,7 +234,7 @@
     "bitcoinLine": "Bitcoin hovorí: \"Overte si to sami.\"",
     "actionText": "Urob prvý krok dnes. Kým ešte môžeš.",
     "button": "Začni teraz ₿",
-    "footer": "Zdieľaj • Tlač • Distribuuj | Open-source • 2025"
+    "footer": "Zdieľaj • Tlač • Distribuuj | Open-source • 2026"
   },
   "share": {
     "title": "Zdieľaj",
@@ -231,7 +274,23 @@
     "noActivity": "Žiadna aktivita",
     "lastUpdated": "Naposledy aktualizované",
     "changelogTitle": "Zmeny v dátach mapy",
-    "changelogEmpty": "Zatiaľ nie sú zaznamenané žiadne zmeny."
+    "changelogEmpty": "Zatiaľ nie sú zaznamenané žiadne zmeny.",
+    "title": "CBDC vo svete",
+    "loading": "Načítavam dáta o CBDC...",
+    "people": "obyvateľov",
+    "launchedIn": "Spustené",
+    "since": "Od",
+    "features": "Vlastnosti",
+    "threats": "Hrozby pre súkromie",
+    "officialSite": "Oficiálna stránka",
+    "dataSource": "Zdroj dát",
+    "scrollHint": "Na priblíženie použi CTRL + koliesko myši",
+    "risk": {
+      "low": "NÍZKE RIZIKO",
+      "medium": "STREDNÉ RIZIKO",
+      "high": "VYSOKÉ RIZIKO",
+      "extreme": "EXTRÉMNE RIZIKO"
+    }
   },
   "news": {
     "title": "Najnovšie správy",

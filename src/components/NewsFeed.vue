@@ -66,6 +66,13 @@ const currentLanguage = computed(() => locale.value.toUpperCase())
 // Fallback news in case RSS fetch fails
 const fallbackNews = [
   {
+    title: "EU Parliament and Council reach provisional agreement on the digital euro",
+    pubDate: "2026-12-10 10:00:00",
+    link: "https://www.consilium.europa.eu/en/policies/digital-euro/timeline/",
+    source: "Council of the EU",
+    description: "Negotiators agreed on the digital euro legal framework. Formal adoption by both institutions is still pending."
+  },
+  {
     title: "ECB moves to next phase of Digital Euro project",
     pubDate: "2024-11-01 10:00:00",
     link: "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html",

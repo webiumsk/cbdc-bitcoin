@@ -25,30 +25,60 @@
         "Privatsphäre",
         "Finanzielle Freiheit"
       ]
+    },
+    "update": {
+      "date": "10.12.2026",
+      "text": "EU-Parlament und Rat haben sich vorläufig auf den digitalen Euro geeinigt. Es fehlen nur noch die förmlichen Abstimmungen.",
+      "link": "Zur Zeitleiste"
     }
   },
   "timeline": {
     "title": "WAS PASSIERT",
+    "now": "HIER STEHEN WIR",
+    "asOf": "Stand: 10. Dezember 2026",
+    "sources": "Quellen",
+    "sourceCouncil": "Rat der EU",
+    "sourceParliament": "Europäisches Parlament",
     "items": [
       {
-        "date": "2023-2025",
-        "title": "Vorbereitungsphase",
+        "date": "Juni 2023",
+        "title": "Vorschlag der EU-Kommission",
+        "description": "Die Kommission legt die Verordnung zum digitalen Euro vor. Offiziell \"nur eine Option\"."
+      },
+      {
+        "date": "2023 – 2025",
+        "title": "Vorbereitungsphase der EZB",
         "description": "EZB testet digitale Euro-Technologie. Offiziell \"nur Forschung\"."
       },
       {
-        "date": "2026-2027",
-        "title": "Politische Entscheidung",
-        "description": "Abstimmung über Implementierung. Lobbyarbeit, Propaganda, \"nationale Sicherheit\"."
+        "date": "19.12.2025",
+        "title": "Rat legt seine Position fest",
+        "description": "Die Mitgliedstaaten einigen sich auf das Mandat für Verhandlungen mit dem Parlament."
       },
       {
-        "date": "2028-2030",
+        "date": "Juli 2026",
+        "title": "Parlament sagt Ja",
+        "description": "Das Europäische Parlament beschließt am 9. Juli seine Position; die Triloge beginnen am 13. Juli."
+      },
+      {
+        "date": "10.12.2026",
+        "title": "Vorläufige Einigung",
+        "description": "Parlament und Rat einigen sich auf die Regeln für den digitalen Euro. Es fehlen nur noch die förmlichen Abstimmungen beider Institutionen."
+      },
+      {
+        "date": "2027",
+        "title": "Verabschiedung und Pilot",
+        "description": "Schlussabstimmungen. Die EZB plant ab dem zweiten Halbjahr einen 12-monatigen Pilot."
+      },
+      {
+        "date": "2029+",
         "title": "CBDC-Start",
-        "description": "Digitaler Euro eingeführt. Erst \"freiwillig\", dann verpflichtend."
+        "description": "Nach einem EZB-Beschluss und mindestens 24 Monaten Vorbereitung. Erst \"freiwillig\", dann verpflichtend."
       },
       {
         "date": "2030+",
         "title": "Ende des Bargelds",
-        "description": "Schrittweise Abschaffung von physischem Geld. Totale digitale Kontrolle."
+        "description": "Heute verspricht man, das Bargeld zu schützen. Ein Versprechen ist keine Garantie. Schrittweise Abschaffung von physischem Geld, totale digitale Kontrolle."
       }
     ]
   },
@@ -87,26 +117,39 @@
   },
   "threats": {
     "title": "4 CBDC-BEDROHUNGEN",
+    "promiseLabel": "Was heute versprochen wird",
+    "realityLabel": "Warum das nicht reicht",
+    "note": "Ein Versprechen heutiger Politiker ist keine Garantie für die Zukunft. Die Regeln einer CBDC legt fest, wer sie ausgibt, und er kann sie ändern.",
+    "sources": "Quellen",
+    "sourceProposal": "Verordnungsvorschlag (EUR-Lex)",
     "items": [
       {
         "number": "01",
         "title": "Ende der Privatsphäre",
-        "description": "EZB wird jeden Kaffee, jedes Geschenk, jeden Kauf sehen. Totale Überwachung des Finanzlebens."
+        "description": "EZB wird jeden Kaffee, jedes Geschenk, jeden Kauf sehen. Totale Überwachung des Finanzlebens.",
+        "promise": "Die EZB soll keinen Zugriff auf die Identität der Nutzer haben, und Offline-Zahlungen sollen so privat sein wie Bargeld.",
+        "reality": "Online-Zahlungen laufen über ein Konto bei einem Anbieter, das mit Ihrem Bankkonto verknüpft ist. Wer die Daten sehen darf, regelt eine Verordnung. Und eine Verordnung lässt sich ändern."
       },
       {
         "number": "02",
         "title": "Programmierbares Geld",
-        "description": "Geld, das verfällt. Kategorien, die Sie nicht kaufen können. Geografische Beschränkungen. Sozialkredit."
+        "description": "Geld, das verfällt. Kategorien, die Sie nicht kaufen können. Geografische Beschränkungen. Sozialkredit.",
+        "promise": "Der Verordnungsvorschlag sagt, der digitale Euro werde kein programmierbares Geld sein.",
+        "reality": "Bedingte Zahlungen soll er aber ermöglichen. Und ein Haltelimit steht bereits in den Regeln: Die EZB legt es fest, die Obergrenze kann alle zwei Jahre angepasst werden, und für Unternehmen kann es null betragen."
       },
       {
         "number": "03",
         "title": "Politische Kontrolle",
-        "description": "Protestieren? Konto eingefroren. Kritisieren? Zahlungen blockiert. Dissident? Finanziell tot."
+        "description": "Protestieren? Konto eingefroren. Kritisieren? Zahlungen blockiert. Dissident? Finanziell tot.",
+        "promise": "Zugang für alle und kostenlose Basisdienste.",
+        "reality": "Sie halten digitale Euro auf einem Konto bei einem Anbieter, nicht mit eigenen Schlüsseln. Wer das Konto führt, kann es auf Anweisung sperren."
       },
       {
         "number": "04",
         "title": "Bargeldabschaffung",
-        "description": "Zuerst \"Ergänzung\", dann \"bevorzugt\", schließlich die einzige Option. Bargeld verschwindet in der Praxis."
+        "description": "Zuerst \"Ergänzung\", dann \"bevorzugt\", schließlich die einzige Option. Bargeld verschwindet in der Praxis.",
+        "promise": "Zum Paket gehört die Regel, dass Händler Bargeld nicht ablehnen dürfen.",
+        "reality": "Dasselbe Paket verpflichtet die meisten Händler, den digitalen Euro anzunehmen. Bargeld wird durch eine Verordnung geschützt, und eine weitere Verordnung kann diesen Schutz wieder aufheben."
       }
     ]
   },
@@ -156,12 +199,12 @@
       {
         "number": "SCHRITT 2",
         "title": "Kaufen Sie einen kleinen Betrag (Test)",
-        "description": "50-100 € um den Prozess zu überprüfen. Idealerweise bei Bitcoinmate - kaufen Sie nicht an Börsen (wegen KYC)."
+        "description": "50-100 € um den Prozess zu überprüfen. Idealerweise P2P, ohne KYC. Kommen Sie zu einem <a href='https://einundzwanzig.space/' target='_blank' rel='noopener'>Einundzwanzig-Meetup</a> in Ihrer Nähe."
       },
       {
         "number": "SCHRITT 3",
         "title": "Kaufen Sie Hardware Wallet",
-        "description": "Trezor, Coldcard (50-150 €). Lassen Sie Bitcoin niemals an einer Börse. \"Not your keys, not your coins.\""
+        "description": "<a href='https://trezor.io' target='_blank' rel='noopener'>Trezor</a> (50-150 €). Lassen Sie Bitcoin niemals an einer Börse und kaufen Sie dort idealerweise auch nicht. \"Not your keys, not your coins.\""
       },
       {
         "number": "SCHRITT 4",
@@ -171,7 +214,7 @@
       {
         "number": "SCHRITT 5",
         "title": "DCA-Strategie",
-        "description": "Dollar Cost Averaging. Kaufen Sie regelmäßig einen kleinen Betrag (50 € wöchentlich). Halten Sie langfristig (5+ Jahre). HODL."
+        "description": "Dollar Cost Averaging. Kaufen Sie regelmäßig einen kleinen Betrag (50 € wöchentlich). Halten Sie langfristig (5+ Jahre). HODL. Siehe <a href='https://dca.dvadsatjeden.org' target='_blank' rel='noopener'>dca.dvadsatjeden.org</a>."
       },
       {
         "number": "SCHRITT 6",
@@ -191,7 +234,7 @@
     "bitcoinLine": "Bitcoin sagt: \"Überprüfen Sie es selbst.\"",
     "actionText": "Machen Sie heute den ersten Schritt. Solange Sie noch können.",
     "button": "Jetzt starten ₿",
-    "footer": "Teilen • Drucken • Verteilen | Open-source • 2025"
+    "footer": "Teilen • Drucken • Verteilen | Open-source • 2026"
   },
   "share": {
     "title": "Teilen",
@@ -231,7 +274,23 @@
     "noActivity": "Keine Aktivität",
     "lastUpdated": "Zuletzt aktualisiert",
     "changelogTitle": "Änderungen an den Kartendaten",
-    "changelogEmpty": "Noch keine Änderungen erfasst."
+    "changelogEmpty": "Noch keine Änderungen erfasst.",
+    "title": "CBDC weltweit",
+    "loading": "CBDC-Daten werden geladen...",
+    "people": "Einwohner",
+    "launchedIn": "Gestartet",
+    "since": "Seit",
+    "features": "Merkmale",
+    "threats": "Risiken für die Privatsphäre",
+    "officialSite": "Offizielle Website",
+    "dataSource": "Datenquelle",
+    "scrollHint": "Zum Zoomen STRG + Mausrad verwenden",
+    "risk": {
+      "low": "NIEDRIGES RISIKO",
+      "medium": "MITTLERES RISIKO",
+      "high": "HOHES RISIKO",
+      "extreme": "EXTREMES RISIKO"
+    }
   },
   "news": {
     "title": "Aktuelle Nachrichten",

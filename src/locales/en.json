@@ -25,30 +25,60 @@
         "Privacy",
         "Financial freedom"
       ]
+    },
+    "update": {
+      "date": "10 Dec 2026",
+      "text": "EU Parliament and Council have reached a provisional agreement on the digital euro. Only the formal votes remain.",
+      "link": "See the timeline"
     }
   },
   "timeline": {
     "title": "WHAT'S HAPPENING",
+    "now": "WE ARE HERE",
+    "asOf": "As of 10 December 2026",
+    "sources": "Sources",
+    "sourceCouncil": "Council of the EU",
+    "sourceParliament": "European Parliament",
     "items": [
       {
-        "date": "2023-2025",
-        "title": "Preparation Phase",
+        "date": "June 2023",
+        "title": "European Commission proposal",
+        "description": "The Commission tables the digital euro regulation. Officially \"just an option\"."
+      },
+      {
+        "date": "2023 – 2025",
+        "title": "ECB preparation phase",
         "description": "ECB testing digital euro technology. Officially \"just research\"."
       },
       {
-        "date": "2026-2027",
-        "title": "Political Decision",
-        "description": "Voting on implementation. Lobbying, propaganda, \"national security\"."
+        "date": "19 Dec 2025",
+        "title": "Council agrees its position",
+        "description": "Member states agree a mandate for negotiations with Parliament."
       },
       {
-        "date": "2028-2030",
-        "title": "CBDC Launch",
-        "description": "Digital euro launched. First \"voluntary\", then mandatory."
+        "date": "July 2026",
+        "title": "Parliament says yes",
+        "description": "The European Parliament adopts its position on 9 July; trilogues start on 13 July."
+      },
+      {
+        "date": "10 Dec 2026",
+        "title": "Provisional agreement",
+        "description": "Parliament and Council agree on the digital euro rules. Only the formal votes of both institutions remain."
+      },
+      {
+        "date": "2027",
+        "title": "Adoption and pilot",
+        "description": "Final votes. The ECB plans a 12-month pilot from the second half of the year."
+      },
+      {
+        "date": "2029+",
+        "title": "CBDC launch",
+        "description": "After an ECB decision and at least 24 months of preparation. First \"voluntary\", then mandatory."
       },
       {
         "date": "2030+",
-        "title": "End of Cash",
-        "description": "Gradual elimination of physical money. Total digital control."
+        "title": "End of cash",
+        "description": "Today they promise to protect cash. A promise is not a guarantee. Gradual elimination of physical money, total digital control."
       }
     ]
   },
@@ -87,26 +117,39 @@
   },
   "threats": {
     "title": "4 CBDC THREATS",
+    "promiseLabel": "What they promise today",
+    "realityLabel": "Why that is not enough",
+    "note": "A promise made by today's politicians is no guarantee for the future. The rules of a CBDC are set by its issuer, and the issuer can change them.",
+    "sources": "Sources",
+    "sourceProposal": "Proposed regulation (EUR-Lex)",
     "items": [
       {
         "number": "01",
         "title": "End of Privacy",
-        "description": "ECB will see every coffee, every gift, every purchase. Total surveillance of financial life."
+        "description": "ECB will see every coffee, every gift, every purchase. Total surveillance of financial life.",
+        "promise": "The ECB is not supposed to have access to user identities, and offline payments are meant to be as private as cash.",
+        "reality": "Online payments run through an account at a provider, linked to your bank account. Who may see the data is set by a regulation. And a regulation can be changed."
       },
       {
         "number": "02",
         "title": "Programmable Money",
-        "description": "Money that expires. Categories you can't buy. Geographic restrictions. Social credit."
+        "description": "Money that expires. Categories you can't buy. Geographic restrictions. Social credit.",
+        "promise": "The proposed regulation says the digital euro will not be programmable money.",
+        "reality": "It will, however, allow conditional payments. And a holding limit is already in the rules: the ECB sets it, the ceiling can be adjusted every two years, and companies can be given zero."
       },
       {
         "number": "03",
         "title": "Political Control",
-        "description": "Protesting? Account frozen. Criticizing? Payments blocked. Dissident? Financially dead."
+        "description": "Protesting? Account frozen. Criticizing? Payments blocked. Dissident? Financially dead.",
+        "promise": "Access for everyone and free basic services.",
+        "reality": "You hold digital euros in an account at a provider, not with your own keys. Whoever runs the account can block it when told to."
       },
       {
         "number": "04",
         "title": "Cash Elimination",
-        "description": "First \"supplement\", then \"preferred\", finally the only option. Cash disappears in practice."
+        "description": "First \"supplement\", then \"preferred\", finally the only option. Cash disappears in practice.",
+        "promise": "The package includes a rule that businesses may not refuse cash.",
+        "reality": "The same package obliges most businesses to accept the digital euro. Cash is protected by a regulation, and another regulation can take that protection away."
       }
     ]
   },
@@ -156,12 +199,12 @@
       {
         "number": "STEP 2",
         "title": "Buy Small Amount (testing)",
-        "description": "50-100 € to verify the process. Ideally at Bitcoinmate - don't buy on exchanges (because of KYC)."
+        "description": "50-100 € to verify the process. Ideally P2P, without KYC. Come to a Bitcoin meetup near you."
       },
       {
         "number": "STEP 3",
         "title": "Buy Hardware Wallet",
-        "description": "Trezor, Coldcard (50-150 €). Never leave Bitcoin on exchange. \"Not your keys, not your coins.\""
+        "description": "<a href='https://trezor.io' target='_blank' rel='noopener'>Trezor</a> (50-150 €). Never leave Bitcoin on an exchange, and ideally do not buy there either. \"Not your keys, not your coins.\""
       },
       {
         "number": "STEP 4",
@@ -171,7 +214,7 @@
       {
         "number": "STEP 5",
         "title": "DCA Strategy",
-        "description": "Dollar Cost Averaging. Buy regularly small amount (50 € weekly). Hold long-term (5+ years). HODL."
+        "description": "Dollar Cost Averaging. Buy a small amount regularly (50 € weekly). Hold long-term (5+ years). HODL. See <a href='https://dca.dvadsatjeden.org' target='_blank' rel='noopener'>dca.dvadsatjeden.org</a>."
       },
       {
         "number": "STEP 6",
@@ -191,7 +234,7 @@
     "bitcoinLine": "Bitcoin says: \"Verify it yourself.\"",
     "actionText": "Take the first step today. While you still can.",
     "button": "Start Now ₿",
-    "footer": "Share • Print • Distribute | Open-source • 2025"
+    "footer": "Share • Print • Distribute | Open-source • 2026"
   },
   "share": {
     "title": "Share",
@@ -243,7 +286,23 @@
     "noActivity": "No Activity",
     "lastUpdated": "Last updated",
     "changelogTitle": "Map data changes",
-    "changelogEmpty": "No recorded changes yet."
+    "changelogEmpty": "No recorded changes yet.",
+    "title": "CBDC World Tracker",
+    "loading": "Loading CBDC data...",
+    "people": "people",
+    "launchedIn": "Launched",
+    "since": "Since",
+    "features": "Features",
+    "threats": "Privacy Threats",
+    "officialSite": "Official Website",
+    "dataSource": "Data Source",
+    "scrollHint": "Use CTRL + scroll to zoom",
+    "risk": {
+      "low": "LOW RISK",
+      "medium": "MEDIUM RISK",
+      "high": "HIGH RISK",
+      "extreme": "EXTREME RISK"
+    }
   },
   "news": {
     "title": "Latest News",

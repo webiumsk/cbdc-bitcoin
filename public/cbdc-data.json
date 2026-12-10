@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "02-04-2026",
+  "lastUpdated": "10-12-2026",
   "countries": [
     {
       "id": "bahamas",
@@ -618,18 +618,19 @@
       "flag": "🇪🇺",
       "cbdcName": "Digital Euro",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 450000000,
       "lat": 50.8503,
       "lng": 4.3517,
       "riskLevel": "high",
-      "description": "ECB preparing digital euro for 2028 launch. Transaction limits and holding caps planned.",
+      "description": "Parliament and Council reached a provisional agreement on the digital euro regulation on 10 Dec 2026; formal adoption is still pending. The ECB plans a 12-month pilot from the second half of 2027. Issuance needs an ECB decision followed by at least 24 months of preparation. The holding limit will be set by the ECB under a ceiling fixed by the Council and can be changed later.",
       "features": [
         "Retail CBDC",
-        "Tiered privacy",
-        "Offline capability",
-        "Holding limits (€3,000)",
-        "Bank intermediation"
+        "Online and offline payments",
+        "Holding limit set by the ECB (around €3,000 floated, not final)",
+        "Zero holding limit possible for companies",
+        "Mandatory acceptance for most merchants",
+        "Distributed through banks and payment providers"
       ],
       "threats": [
         "Transaction limits",
@@ -637,7 +638,9 @@
         "Negative interest rates",
         "Programmability",
         "Cash phase-out",
-        "Privacy erosion"
+        "Privacy erosion",
+        "Limits and rules changeable after launch",
+        "Mandatory merchant acceptance"
       ],
       "url": "https://www.ecb.europa.eu/paym/digital_euro/html/index.en.html"
     },
@@ -1116,7 +1119,7 @@
       "flag": "🇫🇷",
       "cbdcName": "Digital Euro (France)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 68000000,
       "lat": 46.2276,
       "lng": 2.2137,
@@ -1140,7 +1143,7 @@
       "flag": "🇩🇪",
       "cbdcName": "Digital Euro (Germany)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 84500000,
       "lat": 51.1657,
       "lng": 10.4515,
@@ -1164,7 +1167,7 @@
       "flag": "🇮🇹",
       "cbdcName": "Digital Euro (Italy)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 58900000,
       "lat": 41.8719,
       "lng": 12.5674,
@@ -1188,7 +1191,7 @@
       "flag": "🇪🇸",
       "cbdcName": "Digital Euro (Spain)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 47800000,
       "lat": 40.4637,
       "lng": -3.7492,
@@ -1212,7 +1215,7 @@
       "flag": "🇳🇱",
       "cbdcName": "Digital Euro (Netherlands)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 17800000,
       "lat": 52.1326,
       "lng": 5.2913,
@@ -1468,7 +1471,7 @@
       "flag": "🇦🇹",
       "cbdcName": "Digital Euro (Austria)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 9120000,
       "lat": 47.5162,
       "lng": 14.5501,
@@ -1492,12 +1495,12 @@
       "flag": "🇧🇪",
       "cbdcName": "Digital Euro (Belgium)",
       "status": "development",
-      "launchedYear": 2028,
+      "launchedYear": null,
       "population": 11700000,
       "lat": 50.5039,
       "lng": 4.4699,
       "riskLevel": "medium",
-      "description": "Part of EU Digital Euro. ECB headquarters involvement in development.",
+      "description": "Part of EU Digital Euro. Brussels hosts the EU institutions that negotiated the legal framework.",
       "features": [
         "Retail CBDC",
         "EU integration",
@@ -1903,6 +1906,30 @@
       "threats": [
         "Surveillance potential",
         "Privacy concerns"
+      ],
+      "url": null
+    },
+    {
+      "id": "slovakia",
+      "name": "Slovakia",
+      "flag": "🇸🇰",
+      "cbdcName": "Digital Euro (Slovakia)",
+      "status": "development",
+      "launchedYear": null,
+      "population": 5420000,
+      "lat": 48.669,
+      "lng": 19.699,
+      "riskLevel": "high",
+      "description": "Part of EU Digital Euro as a euro-area member. The right to pay in cash was written into the Slovak constitution in 2023.",
+      "features": [
+        "Retail CBDC",
+        "EU integration",
+        "Constitutional right to cash payments"
+      ],
+      "threats": [
+        "Transaction monitoring",
+        "Holding caps",
+        "Cash displacement"
       ],
       "url": null
     }
