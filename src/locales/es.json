@@ -302,5 +302,102 @@
     "globalNews": "Noticias globales",
     "noNewsFound": "No se encontraron noticias locales sobre CBDC.",
     "switchToGlobal": "Cambiar a noticias globales"
+  },
+  "cases": {
+    "title": "YA HA PASADO",
+    "subtitle": "No son teorías. Cinco casos, cada uno con su fuente.",
+    "quote": "La diferencia clave con la CBDC es que el banco central tendrá control absoluto sobre las reglas y regulaciones que determinarán el uso de esa expresión del pasivo del banco central, y además tendremos la tecnología para hacerlo cumplir.",
+    "quoteAuthor": "Agustín Carstens, entonces director general del Banco de Pagos Internacionales (BPI), en un evento del FMI",
+    "threatLabel": "Amenaza",
+    "showOnMap": "Ver en el mapa",
+    "source": "Fuente",
+    "faqTeaser": "¿Has oído «aquí no pasará» o «pero si es voluntario»?",
+    "faqLink": "Objeciones y respuestas",
+    "items": [
+      {
+        "country": "China",
+        "when": "2020",
+        "tag": "CBDC",
+        "title": "Dinero con fecha de caducidad",
+        "text": "En Shenzhen, 50 000 ganadores de un sorteo recibieron 200 yuanes digitales cada uno. Solo podían gastarlos durante una semana y solo en tiendas seleccionadas de un distrito. Lo que sobró lo recuperó el sistema."
+      },
+      {
+        "country": "Nigeria",
+        "when": "2022",
+        "tag": "CBDC y efectivo",
+        "title": "Límite al efectivo cuando nadie quería la CBDC",
+        "text": "Según estimaciones, menos del 0,5 % de la población usaba la eNaira. En diciembre de 2022 el banco central limitó las retiradas de efectivo a 100 000 nairas por semana, con un máximo de 20 000 al día en cajeros (unos 45 dólares). Justificó la medida en parte por el impulso a la eNaira. Más tarde subió el límite."
+      },
+      {
+        "country": "Brasil",
+        "when": "2023",
+        "tag": "CBDC",
+        "title": "La congelación, en el propio código",
+        "text": "Cuando el banco central publicó el código del piloto del real digital, un desarrollador encontró funciones para congelar fondos y reducir saldos. El banco central confirmó que estaban en la versión de prueba."
+      },
+      {
+        "country": "Canadá",
+        "when": "2022",
+        "tag": "Cuentas bancarias",
+        "title": "Cuentas congeladas de personas vinculadas a una protesta",
+        "text": "Durante la protesta de los camioneros el gobierno invocó la Ley de Emergencias y los bancos congelaron las cuentas de personas vinculadas a la protesta, incluidas cuentas conjuntas y familiares. El Tribunal Federal en 2024 y el Tribunal de Apelación en 2026 dictaminaron que fue injustificado. No era una CBDC. Bastaron las cuentas corrientes."
+      },
+      {
+        "country": "Unión Europea",
+        "when": "2027",
+        "tag": "Efectivo",
+        "title": "Un tope a los pagos en efectivo",
+        "text": "Desde el 10 de julio de 2027 estará prohibido en toda la UE pagar a comercios más de 10 000 € en efectivo. Los Estados miembros pueden fijar un límite menor. No es una propuesta: el reglamento se aprobó en 2024."
+      }
+    ]
+  },
+  "faq": {
+    "meta": {
+      "title": "Euro digital: objeciones y respuestas | CBDC vs Bitcoin",
+      "description": "¿Es voluntario el euro digital? ¿Verá el BCE mis pagos? ¿Seguirá el efectivo? Respuestas a las objeciones más habituales, con fuentes."
+    },
+    "title": "Objeciones y respuestas",
+    "intro": "Lo que la gente dice sobre el euro digital y por qué no basta.",
+    "back": "Volver a la página principal",
+    "casesLink": "Ver los casos reales",
+    "sources": "Fuentes",
+    "items": [
+      {
+        "q": "Pero si es voluntario.",
+        "a": "Para ti, hoy, sí. Para los comercios no: la mayoría tendrá que aceptarlo. Lo voluntario es un ajuste que vale hasta que alguien lo cambia. La eNaira de Nigeria también era voluntaria y, cuando la gente no la quiso, el banco central limitó las retiradas de efectivo."
+      },
+      {
+        "q": "Ya pago con tarjeta. ¿Cuál es la diferencia?",
+        "a": "Hoy tu dinero está en uno de muchos bancos. Puedes irte a la competencia o sacar efectivo. El euro digital tiene un solo emisor y unas mismas reglas para toda la zona euro. El límite de tenencia lo fijará el BCE para todos a la vez. La tarjeta es un producto del banco; la CBDC es infraestructura del banco central."
+      },
+      {
+        "q": "El BCE no verá quién soy.",
+        "a": "Esa es la promesa de hoy. Los pagos online pasarán por un proveedor que te conoce y por una cuenta vinculada a tu banco. Quién puede ver los datos lo decide un reglamento. Y un reglamento se cambia con una votación, no con tu consentimiento."
+      },
+      {
+        "q": "No será dinero programable.",
+        "a": "Eso dice la propuesta. Pero también prevé pagos condicionados y un límite de cuántos euros digitales puedes tener. Un límite es una regla escrita en el sistema. China ya repartió yuanes digitales que caducaban a la semana."
+      },
+      {
+        "q": "Un límite de 3 000 € no me afecta.",
+        "a": "No se trata de la cifra. Se trata de que sobre tu dinero hay un límite que fija otro. La cifra exacta aún no está decidida; la fijará el BCE y el techo puede cambiarse cada dos años. A las empresas se les puede poner cero."
+      },
+      {
+        "q": "El efectivo se queda de todos modos.",
+        "a": "El paquete de hoy protege el efectivo. Pero desde julio de 2027 la UE limita a 10 000 € los pagos en efectivo a comercios, y la mayoría de los comercios tendrá que aceptar el euro digital. La protección del efectivo es una norma como cualquier otra: se puede cambiar."
+      },
+      {
+        "q": "Quien no hace nada malo no tiene nada que temer.",
+        "a": "En Canadá, en 2022, se congelaron cuentas de personas vinculadas a una protesta, incluidas cuentas conjuntas y familiares. Solo años después los tribunales dictaminaron que fue injustificado. Qué es «malo» lo decide quien esté en el poder."
+      },
+      {
+        "q": "Bitcoin también es rastreable y volátil.",
+        "a": "Sí. Las transacciones son públicas y la privacidad exige buenos hábitos. El precio se mueve mucho a corto plazo. La diferencia está en otra parte: ningún banco central ni gobierno puede cambiar las reglas de Bitcoin, y nadie puede congelar el bitcoin que guardas en tu propio monedero."
+      },
+      {
+        "q": "¿Cuándo llega?",
+        "a": "El acuerdo provisional es del 10 de diciembre de 2026. Después vienen las votaciones formales del Parlamento y el Consejo, un piloto del BCE desde el segundo semestre de 2027 y al menos 24 meses de preparación tras la decisión del BCE. Es decir, hacia 2029 como muy pronto."
+      }
+    ]
   }
 }

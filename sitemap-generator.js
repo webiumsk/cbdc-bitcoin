@@ -57,10 +57,9 @@ function generateSitemap() {
   // Country detail pages are not listed: the router has no /country/:id route yet.
   // Add them back here once those pages exist, otherwise the sitemap points to empty URLs.
 
-  // Static pages (optional)
-  /*const staticPages = [
-    { path: "/about", priority: "0.6", changefreq: "monthly" },
-    { path: "/resources", priority: "0.7", changefreq: "weekly" },
+  // Other pages (must match PAGES in src/data/site.js)
+  const staticPages = [
+    { path: "/faq", priority: "0.8", changefreq: "weekly" },
   ];
 
   staticPages.forEach((page) => {
@@ -75,7 +74,7 @@ function generateSitemap() {
       xml += generateLanguageAlternates(page.path);
       xml += "  </url>\n\n";
     });
-  });*/
+  });
 
   xml += "</urlset>";
   return xml;

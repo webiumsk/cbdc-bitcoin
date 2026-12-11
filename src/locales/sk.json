@@ -302,5 +302,102 @@
     "globalNews": "Globálne správy",
     "noNewsFound": "Nenašli sa žiadne lokálne správy o CBDC.",
     "switchToGlobal": "Prepnúť na globálne správy"
+  },
+  "cases": {
+    "title": "UŽ SA TO STALO",
+    "subtitle": "Nie sú to teórie. Päť prípadov, každý so zdrojom.",
+    "quote": "Kľúčový rozdiel pri CBDC je, že centrálna banka bude mať absolútnu kontrolu nad pravidlami a predpismi, ktoré určia používanie tohto záväzku centrálnej banky, a budeme mať aj technológiu, ako to vynútiť.",
+    "quoteAuthor": "Agustín Carstens, vtedajší generálny riaditeľ Banky pre medzinárodné zúčtovanie (BIS), na podujatí MMF",
+    "threatLabel": "Hrozba",
+    "showOnMap": "Ukázať na mape",
+    "source": "Zdroj",
+    "faqTeaser": "Počul si „to sa u nás nestane“ alebo „veď je to dobrovoľné“?",
+    "faqLink": "Námietky a odpovede",
+    "items": [
+      {
+        "country": "Čína",
+        "when": "2020",
+        "tag": "CBDC",
+        "title": "Peniaze s dátumom spotreby",
+        "text": "V Šen-čene rozdali v lotérii 50 000 ľuďom po 200 digitálnych jüanov. Minúť sa dali len počas jedného týždňa a len vo vybraných obchodoch jednej mestskej časti. Čo ostalo, systém si vzal späť."
+      },
+      {
+        "country": "Nigéria",
+        "when": "2022",
+        "tag": "CBDC a hotovosť",
+        "title": "Limit na hotovosť, keď CBDC nikto nechcel",
+        "text": "eNairu podľa odhadov používalo menej ako 0,5 % ľudí. V decembri 2022 centrálna banka obmedzila výbery hotovosti na 100 000 nair týždenne, z bankomatu najviac 20 000 denne (asi 45 dolárov). Opatrenie zdôvodnila aj podporou eNairy. Limit neskôr zvýšila."
+      },
+      {
+        "country": "Brazília",
+        "when": "2023",
+        "tag": "CBDC",
+        "title": "Zmrazenie účtu priamo v kóde",
+        "text": "Keď centrálna banka zverejnila kód pilotu digitálneho realu, vývojár v ňom našiel funkcie na zmrazenie prostriedkov a zníženie zostatku. Centrálna banka potvrdila, že v testovacej verzii sú."
+      },
+      {
+        "country": "Kanada",
+        "when": "2022",
+        "tag": "Bankové účty",
+        "title": "Zmrazené účty ľudí z protestu",
+        "text": "Vláda počas protestu kamionistov použila zákon o núdzových situáciách a banky zmrazili účty ľudí spojených s protestom, vrátane spoločných a rodinných účtov. Federálny súd v roku 2024 a odvolací súd v roku 2026 rozhodli, že to bolo neoprávnené. Nešlo o CBDC, stačili obyčajné účty."
+      },
+      {
+        "country": "Európska únia",
+        "when": "2027",
+        "tag": "Hotovosť",
+        "title": "Strop na platby v hotovosti",
+        "text": "Od 10. júla 2027 bude v celej EÚ zakázané platiť obchodníkom v hotovosti viac ako 10 000 €. Členské štáty môžu mať limit aj nižší. Nie je to návrh, nariadenie je schválené od roku 2024."
+      }
+    ]
+  },
+  "faq": {
+    "meta": {
+      "title": "Digitálne euro: námietky a odpovede | CBDC vs Bitcoin",
+      "description": "Je digitálne euro dobrovoľné? Uvidí ECB moje platby? Ostane hotovosť? Odpovede na najčastejšie námietky, so zdrojmi."
+    },
+    "title": "Námietky a odpovede",
+    "intro": "Čo ľudia hovoria o digitálnom eure a prečo to nestačí.",
+    "back": "Späť na hlavnú stránku",
+    "casesLink": "Pozri prípady zo sveta",
+    "sources": "Zdroje",
+    "items": [
+      {
+        "q": "Veď je to dobrovoľné.",
+        "a": "Pre teba dnes áno. Pre obchodníkov nie: väčšina ho bude musieť prijímať. Dobrovoľnosť je nastavenie, ktoré platí, kým ho niekto nezmení. Aj nigérijská eNaira bola dobrovoľná, a keď ju ľudia nechceli, centrálna banka obmedzila výbery hotovosti."
+      },
+      {
+        "q": "Kartou platím už teraz. Aký je rozdiel?",
+        "a": "Dnes máš peniaze v jednej z mnohých bánk. Môžeš odísť ku konkurencii alebo si vybrať hotovosť. Digitálne euro má jedného vydavateľa a jedny pravidlá pre celú eurozónu. Limit držby určí ECB pre všetkých naraz. Karta je produkt banky, CBDC je infraštruktúra centrálnej banky."
+      },
+      {
+        "q": "ECB predsa neuvidí, kto som.",
+        "a": "To je dnešný sľub. Online platby pôjdu cez poskytovateľa, ktorý ťa pozná, a cez účet prepojený s tvojou bankou. Kto smie údaje vidieť, určuje nariadenie. A nariadenie sa mení hlasovaním, nie tvojím súhlasom."
+      },
+      {
+        "q": "Nebudú to programovateľné peniaze.",
+        "a": "Návrh to tvrdí. Zároveň počíta s podmienenými platbami a s limitom, koľko digitálnych eur smieš držať. Limit je pravidlo zapísané v systéme. V Číne už rozdávali digitálne jüany, ktoré po týždni prepadli."
+      },
+      {
+        "q": "Limit 3 000 € sa ma netýka.",
+        "a": "Nejde o sumu. Ide o to, že nad tvojimi peniazmi je limit, ktorý určuje niekto iný. Presné číslo ešte nie je stanovené, určí ho ECB a strop sa môže meniť každé dva roky. Firmy môžu dostať nulu."
+      },
+      {
+        "q": "Hotovosť predsa ostáva.",
+        "a": "Dnešný balík hotovosť chráni. Od júla 2027 však v EÚ platí strop 10 000 € na platby v hotovosti obchodníkom a väčšina obchodníkov bude musieť prijímať digitálne euro. Ochrana hotovosti je predpis ako každý iný: dá sa zmeniť."
+      },
+      {
+        "q": "Kto nič zlé nerobí, nemá sa čoho báť.",
+        "a": "V Kanade v roku 2022 zmrazili účty ľuďom spojeným s protestom, vrátane spoločných a rodinných účtov. Súdy až o roky neskôr rozhodli, že to bolo neoprávnené. Čo je „zlé“, určuje ten, kto je práve pri moci."
+      },
+      {
+        "q": "Bitcoin je predsa tiež sledovateľný a kolíše.",
+        "a": "Áno. Transakcie sú verejné a súkromie si vyžaduje správne návyky. Cena krátkodobo kolíše. Rozdiel je inde: pravidlá Bitcoinu nemôže zmeniť žiadna centrálna banka ani vláda a bitcoin vo vlastnej peňaženke ti nikto nezmrazí."
+      },
+      {
+        "q": "Kedy to príde?",
+        "a": "Predbežná dohoda je z 10. decembra 2026. Nasleduje formálne hlasovanie Parlamentu a Rady, pilot ECB od druhej polovice 2027 a po rozhodnutí ECB najmenej 24 mesiacov príprav. Najskôr teda okolo roku 2029."
+      }
+    ]
   }
 }

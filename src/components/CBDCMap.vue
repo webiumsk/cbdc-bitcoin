@@ -155,6 +155,7 @@ import { ref, onMounted, onUnmounted, computed, watch } from 'vue'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { useI18n } from 'vue-i18n'
+import { focusRequest } from '../mapFocus'
 
 const { t, locale } = useI18n()
 
@@ -337,6 +338,16 @@ onUnmounted(() => {
     map.remove()
     map = null
   }
+})
+
+// Another section asked to show a country (e.g. "Show on the map" in Cases.vue)
+watch(focusRequest, (req) => {
+  const country = countries.value.find((c) => c.id === req.id)
+  if (!country) return
+  filterStatus.value = 'all'
+  selectedCountry.value = country
+  mapContainer.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  if (map) map.setView([country.lat, country.lng], 4)
 })
 
 // Watch for filter changes

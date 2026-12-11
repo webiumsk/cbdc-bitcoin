@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://cbdc.icu/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/"/>
@@ -16,7 +16,7 @@
 
   <url>
     <loc>https://cbdc.icu/sk/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/"/>
@@ -28,7 +28,7 @@
 
   <url>
     <loc>https://cbdc.icu/es/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/"/>
@@ -40,7 +40,7 @@
 
   <url>
     <loc>https://cbdc.icu/de/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/"/>
@@ -48,6 +48,54 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://cbdc.icu/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://cbdc.icu/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cbdc.icu/"/>
+  </url>
+
+  <url>
+    <loc>https://cbdc.icu/faq</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/faq"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://cbdc.icu/sk/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbdc.icu/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cbdc.icu/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbdc.icu/faq"/>
+  </url>
+
+  <url>
+    <loc>https://cbdc.icu/sk/faq</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/faq"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://cbdc.icu/sk/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbdc.icu/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cbdc.icu/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbdc.icu/faq"/>
+  </url>
+
+  <url>
+    <loc>https://cbdc.icu/es/faq</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/faq"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://cbdc.icu/sk/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbdc.icu/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cbdc.icu/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbdc.icu/faq"/>
+  </url>
+
+  <url>
+    <loc>https://cbdc.icu/de/faq</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cbdc.icu/faq"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://cbdc.icu/sk/faq"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cbdc.icu/es/faq"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cbdc.icu/de/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cbdc.icu/faq"/>
   </url>
 
 </urlset>

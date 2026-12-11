@@ -302,5 +302,102 @@
     "globalNews": "Globale Nachrichten",
     "noNewsFound": "Keine lokalen Nachrichten über CBDC gefunden.",
     "switchToGlobal": "Zu globalen Nachrichten wechseln"
+  },
+  "cases": {
+    "title": "ES IST BEREITS PASSIERT",
+    "subtitle": "Das sind keine Theorien. Fünf Fälle, jeder mit Quelle.",
+    "quote": "Der entscheidende Unterschied bei der CBDC ist, dass die Zentralbank die absolute Kontrolle über die Regeln und Vorschriften haben wird, die die Verwendung dieser Zentralbankverbindlichkeit bestimmen, und wir werden auch die Technologie haben, um das durchzusetzen.",
+    "quoteAuthor": "Agustín Carstens, damals Generaldirektor der Bank für Internationalen Zahlungsausgleich (BIZ), bei einer IWF-Veranstaltung",
+    "threatLabel": "Bedrohung",
+    "showOnMap": "Auf der Karte zeigen",
+    "source": "Quelle",
+    "faqTeaser": "Schon gehört: „Bei uns passiert das nicht“ oder „Es ist doch freiwillig“?",
+    "faqLink": "Einwände und Antworten",
+    "items": [
+      {
+        "country": "China",
+        "when": "2020",
+        "tag": "CBDC",
+        "title": "Geld mit Verfallsdatum",
+        "text": "In Shenzhen erhielten 50.000 Lotteriegewinner je 200 digitale Yuan. Das Geld ließ sich nur innerhalb einer Woche und nur in ausgewählten Geschäften eines Stadtbezirks ausgeben. Was übrig blieb, zog das System wieder ein."
+      },
+      {
+        "country": "Nigeria",
+        "when": "2022",
+        "tag": "CBDC und Bargeld",
+        "title": "Bargeldlimit, als niemand die CBDC wollte",
+        "text": "Schätzungen zufolge nutzten weniger als 0,5 % der Menschen die eNaira. Im Dezember 2022 begrenzte die Zentralbank Bargeldabhebungen auf 100.000 Naira pro Woche, am Geldautomaten höchstens 20.000 pro Tag (rund 45 Dollar). Sie begründete das auch mit der Förderung der eNaira. Später hob sie das Limit an."
+      },
+      {
+        "country": "Brasilien",
+        "when": "2023",
+        "tag": "CBDC",
+        "title": "Einfrieren direkt im Code",
+        "text": "Als die Zentralbank den Code ihres Pilotprojekts zum digitalen Real veröffentlichte, fand ein Entwickler darin Funktionen zum Einfrieren von Guthaben und zum Verringern von Salden. Die Zentralbank bestätigte, dass sie in der Testversion enthalten sind."
+      },
+      {
+        "country": "Kanada",
+        "when": "2022",
+        "tag": "Bankkonten",
+        "title": "Eingefrorene Konten von Menschen aus dem Protestumfeld",
+        "text": "Während des Trucker-Protests wandte die Regierung das Notstandsgesetz an, und Banken froren Konten von Menschen ein, die mit dem Protest in Verbindung standen, darunter Gemeinschafts- und Familienkonten. Das Bundesgericht 2024 und das Berufungsgericht 2026 entschieden, dass das ungerechtfertigt war. Es war keine CBDC. Gewöhnliche Konten genügten."
+      },
+      {
+        "country": "Europäische Union",
+        "when": "2027",
+        "tag": "Bargeld",
+        "title": "Obergrenze für Barzahlungen",
+        "text": "Ab dem 10. Juli 2027 ist es EU-weit verboten, Händlern mehr als 10.000 € in bar zu zahlen. Die Mitgliedstaaten dürfen niedrigere Grenzen festlegen. Das ist kein Vorschlag: Die Verordnung wurde 2024 verabschiedet."
+      }
+    ]
+  },
+  "faq": {
+    "meta": {
+      "title": "Digitaler Euro: Einwände und Antworten | CBDC vs Bitcoin",
+      "description": "Ist der digitale Euro freiwillig? Sieht die EZB meine Zahlungen? Bleibt das Bargeld? Antworten auf die häufigsten Einwände, mit Quellen."
+    },
+    "title": "Einwände und Antworten",
+    "intro": "Was über den digitalen Euro gesagt wird und warum das nicht reicht.",
+    "back": "Zurück zur Hauptseite",
+    "casesLink": "Zu den Fällen aus der Praxis",
+    "sources": "Quellen",
+    "items": [
+      {
+        "q": "Es ist doch freiwillig.",
+        "a": "Für Sie heute ja. Für Händler nicht: Die meisten müssen ihn annehmen. Freiwilligkeit ist eine Einstellung, die gilt, bis jemand sie ändert. Auch Nigerias eNaira war freiwillig, und als die Menschen sie nicht wollten, begrenzte die Zentralbank die Bargeldabhebungen."
+      },
+      {
+        "q": "Ich zahle schon mit Karte. Wo ist der Unterschied?",
+        "a": "Heute liegt Ihr Geld bei einer von vielen Banken. Sie können zur Konkurrenz wechseln oder Bargeld abheben. Der digitale Euro hat einen Emittenten und ein Regelwerk für den gesamten Euroraum. Das Haltelimit legt die EZB für alle auf einmal fest. Die Karte ist ein Bankprodukt, die CBDC ist Infrastruktur der Zentralbank."
+      },
+      {
+        "q": "Die EZB sieht doch nicht, wer ich bin.",
+        "a": "Das ist das heutige Versprechen. Online-Zahlungen laufen über einen Anbieter, der Sie kennt, und über ein mit Ihrer Bank verknüpftes Konto. Wer die Daten sehen darf, regelt eine Verordnung. Und eine Verordnung wird durch eine Abstimmung geändert, nicht durch Ihre Zustimmung."
+      },
+      {
+        "q": "Es wird kein programmierbares Geld sein.",
+        "a": "So steht es im Vorschlag. Er sieht aber auch bedingte Zahlungen und ein Limit vor, wie viele digitale Euro Sie halten dürfen. Ein Limit ist eine im System hinterlegte Regel. China hat bereits digitale Yuan verteilt, die nach einer Woche verfielen."
+      },
+      {
+        "q": "Ein Limit von 3.000 € betrifft mich nicht.",
+        "a": "Es geht nicht um den Betrag. Es geht darum, dass über Ihrem Geld ein Limit steht, das jemand anderes festlegt. Die genaue Zahl steht noch nicht fest; die EZB legt sie fest, und die Obergrenze kann alle zwei Jahre geändert werden. Für Unternehmen kann sie null betragen."
+      },
+      {
+        "q": "Das Bargeld bleibt doch.",
+        "a": "Das heutige Paket schützt das Bargeld. Ab Juli 2027 gilt in der EU aber eine Obergrenze von 10.000 € für Barzahlungen an Händler, und die meisten Händler müssen den digitalen Euro annehmen. Der Schutz des Bargelds ist eine Vorschrift wie jede andere: Sie lässt sich ändern."
+      },
+      {
+        "q": "Wer nichts Falsches tut, hat nichts zu befürchten.",
+        "a": "In Kanada wurden 2022 Konten von Menschen aus dem Umfeld eines Protests eingefroren, darunter Gemeinschafts- und Familienkonten. Erst Jahre später entschieden die Gerichte, dass das ungerechtfertigt war. Was „falsch“ ist, bestimmt, wer gerade an der Macht ist."
+      },
+      {
+        "q": "Bitcoin ist doch auch nachverfolgbar und schwankt.",
+        "a": "Ja. Transaktionen sind öffentlich, und Privatsphäre erfordert gute Gewohnheiten. Der Kurs schwankt kurzfristig stark. Der Unterschied liegt woanders: Keine Zentralbank und keine Regierung kann die Regeln von Bitcoin ändern, und Bitcoin in Ihrer eigenen Wallet kann niemand einfrieren."
+      },
+      {
+        "q": "Wann kommt er?",
+        "a": "Die vorläufige Einigung stammt vom 10. Dezember 2026. Es folgen die förmlichen Abstimmungen in Parlament und Rat, ein EZB-Pilot ab dem zweiten Halbjahr 2027 und nach einem EZB-Beschluss mindestens 24 Monate Vorbereitung. Also frühestens um 2029."
+      }
+    ]
   }
 }
