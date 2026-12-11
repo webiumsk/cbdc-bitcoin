@@ -8,6 +8,7 @@
     "prebuild": "npm run generate:sitemap",
     "dev": "vite",
     "build": "vite build",
+    "postbuild": "node scripts/localize-html.mjs",
     "preview": "vite preview",
     "update:data": "node scripts/ingest.mjs && node scripts/build-cbdc-data.mjs",
     "research:sources": "node scripts/research-sources.mjs"

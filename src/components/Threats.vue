@@ -2,34 +2,34 @@
   <div class="section threats">
     <h2>⚠️ {{ t('threats.title') }}</h2>
     <div class="threat-cards">
-      <div class="threat-card">
-        <div class="number">{{ t('threats.items[0].number') }}</div>
-        <h3>{{ t('threats.items[0].title') }}</h3>
-        <p>{{ t('threats.items[0].description') }}</p>
-      </div>
-      
-      <div class="threat-card">
-        <div class="number">{{ t('threats.items[1].number') }}</div>
-        <h3>{{ t('threats.items[1].title') }}</h3>
-        <p>{{ t('threats.items[1].description') }}</p>
-      </div>
-      
-      <div class="threat-card">
-        <div class="number">{{ t('threats.items[2].number') }}</div>
-        <h3>{{ t('threats.items[2].title') }}</h3>
-        <p>{{ t('threats.items[2].description') }}</p>
-      </div>
-      
-      <div class="threat-card">
-        <div class="number">{{ t('threats.items[3].number') }}</div>
-        <h3>{{ t('threats.items[3].title') }}</h3>
-        <p>{{ t('threats.items[3].description') }}</p>
+      <div v-for="i in threatIndexes" :key="i" class="threat-card">
+        <div class="number">{{ t(`threats.items[${i}].number`) }}</div>
+        <h3>{{ t(`threats.items[${i}].title`) }}</h3>
+        <p>{{ t(`threats.items[${i}].description`) }}</p>
+        <dl class="threat-check">
+          <dt class="promise">{{ t('threats.promiseLabel') }}</dt>
+          <dd>{{ t(`threats.items[${i}].promise`) }}</dd>
+          <dt class="reality">{{ t('threats.realityLabel') }}</dt>
+          <dd>{{ t(`threats.items[${i}].reality`) }}</dd>
+        </dl>
       </div>
     </div>
+
+    <p class="threats-note">{{ t('threats.note') }}</p>
+    <p class="threats-sources">
+      {{ t('threats.sources') }}:
+      <a href="https://www.consilium.europa.eu/en/policies/digital-euro/timeline/" target="_blank" rel="noopener">{{ t('timeline.sourceCouncil') }}</a>,
+      <a href="https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-digital-euro" target="_blank" rel="noopener">{{ t('timeline.sourceParliament') }}</a>,
+      <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0369" target="_blank" rel="noopener">{{ t('threats.sourceProposal') }}</a>
+    </p>
   </div>
 </template>
 
 <script setup>
 import { useI18n } from 'vue-i18n'
+
 const { t } = useI18n()
+
+// One index per entry in `threats.items` of the locale files.
+const threatIndexes = [0, 1, 2, 3]
 </script>

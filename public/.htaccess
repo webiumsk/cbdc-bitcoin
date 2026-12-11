@@ -4,6 +4,14 @@
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+  # Jazykové verzie so statickými meta tagmi (náhľady pri zdieľaní); generuje scripts/localize-html.mjs.
+  # Ak súbor neexistuje, požiadavka spadne na všeobecné pravidlo nižšie (index.html).
+  RewriteCond %{DOCUMENT_ROOT}/index.$1.html -f
+  RewriteRule ^(sk|es|de)/?$ /index.$1.html [L]
+  RewriteCond %{DOCUMENT_ROOT}/faq.en.html -f
+  RewriteRule ^faq/?$ /faq.en.html [L]
+  RewriteCond %{DOCUMENT_ROOT}/faq.$1.html -f
+  RewriteRule ^(sk|es|de)/faq/?$ /faq.$1.html [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]

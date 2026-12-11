@@ -25,30 +25,60 @@
         "Privacidad",
         "Libertad financiera"
       ]
+    },
+    "update": {
+      "date": "10 dic 2026",
+      "text": "El Parlamento y el Consejo de la UE han alcanzado un acuerdo provisional sobre el euro digital. Solo quedan las votaciones formales.",
+      "link": "Ver la cronología"
     }
   },
   "timeline": {
     "title": "QUÉ ESTÁ PASANDO",
+    "now": "ESTAMOS AQUÍ",
+    "asOf": "Situación a 10 de diciembre de 2026",
+    "sources": "Fuentes",
+    "sourceCouncil": "Consejo de la UE",
+    "sourceParliament": "Parlamento Europeo",
     "items": [
       {
-        "date": "2023-2025",
-        "title": "Fase de preparación",
+        "date": "Junio 2023",
+        "title": "Propuesta de la Comisión Europea",
+        "description": "La Comisión presenta el reglamento del euro digital. Oficialmente \"solo una opción\"."
+      },
+      {
+        "date": "2023 – 2025",
+        "title": "Fase de preparación del BCE",
         "description": "BCE probando la tecnología del euro digital. Oficialmente \"solo investigación\"."
       },
       {
-        "date": "2026-2027",
-        "title": "Decisión política",
-        "description": "Votación sobre la implementación. Lobby, propaganda, \"seguridad nacional\"."
+        "date": "19 dic 2025",
+        "title": "El Consejo fija su posición",
+        "description": "Los Estados miembros acuerdan el mandato para negociar con el Parlamento."
       },
       {
-        "date": "2028-2030",
+        "date": "Julio 2026",
+        "title": "El Parlamento dice sí",
+        "description": "El Parlamento Europeo adopta su posición el 9 de julio; los trílogos empiezan el 13 de julio."
+      },
+      {
+        "date": "10 dic 2026",
+        "title": "Acuerdo provisional",
+        "description": "El Parlamento y el Consejo pactan las reglas del euro digital. Solo quedan las votaciones formales de ambas instituciones."
+      },
+      {
+        "date": "2027",
+        "title": "Aprobación y piloto",
+        "description": "Votaciones finales. El BCE prevé un piloto de 12 meses desde el segundo semestre del año."
+      },
+      {
+        "date": "2029+",
         "title": "Lanzamiento CBDC",
-        "description": "Euro digital lanzado. Primero \"voluntario\", luego obligatorio."
+        "description": "Tras la decisión del BCE y al menos 24 meses de preparación. Primero \"voluntario\", luego obligatorio."
       },
       {
         "date": "2030+",
         "title": "Fin del efectivo",
-        "description": "Eliminación gradual del dinero físico. Control digital total."
+        "description": "Hoy prometen proteger el efectivo. Una promesa no es una garantía. Eliminación gradual del dinero físico, control digital total."
       }
     ]
   },
@@ -87,26 +117,39 @@
   },
   "threats": {
     "title": "4 AMENAZAS CBDC",
+    "promiseLabel": "Lo que prometen hoy",
+    "realityLabel": "Por qué no basta",
+    "note": "La promesa de los políticos de hoy no garantiza nada para el futuro. Las reglas de una CBDC las fija quien la emite, y puede cambiarlas.",
+    "sources": "Fuentes",
+    "sourceProposal": "Propuesta de reglamento (EUR-Lex)",
     "items": [
       {
         "number": "01",
         "title": "Fin de la privacidad",
-        "description": "El BCE verá cada café, cada regalo, cada compra. Vigilancia total de la vida financiera."
+        "description": "El BCE verá cada café, cada regalo, cada compra. Vigilancia total de la vida financiera.",
+        "promise": "El BCE no debe tener acceso a la identidad de los usuarios y los pagos offline deben ser tan privados como el efectivo.",
+        "reality": "Los pagos online pasan por una cuenta en un proveedor, vinculada a tu cuenta bancaria. Quién puede ver los datos lo decide un reglamento. Y un reglamento se puede cambiar."
       },
       {
         "number": "02",
         "title": "Dinero programable",
-        "description": "Dinero que caduca. Categorías que no puedes comprar. Restricciones geográficas. Crédito social."
+        "description": "Dinero que caduca. Categorías que no puedes comprar. Restricciones geográficas. Crédito social.",
+        "promise": "La propuesta de reglamento dice que el euro digital no será dinero programable.",
+        "reality": "Pero sí permitirá pagos condicionados. Y el límite de tenencia ya está en las reglas: lo fija el BCE, el techo puede ajustarse cada dos años y a las empresas se les puede poner cero."
       },
       {
         "number": "03",
         "title": "Control político",
-        "description": "¿Protestando? Cuenta congelada. ¿Criticando? Pagos bloqueados. ¿Disidente? Financieramente muerto."
+        "description": "¿Protestando? Cuenta congelada. ¿Criticando? Pagos bloqueados. ¿Disidente? Financieramente muerto.",
+        "promise": "Acceso para todos y servicios básicos gratuitos.",
+        "reality": "Tienes los euros digitales en una cuenta de un proveedor, no con tus propias claves. Quien gestiona la cuenta puede bloquearla cuando se lo ordenen."
       },
       {
         "number": "04",
         "title": "Eliminación del efectivo",
-        "description": "Primero \"complemento\", luego \"preferido\", finalmente la única opción. El efectivo desaparece en la práctica."
+        "description": "Primero \"complemento\", luego \"preferido\", finalmente la única opción. El efectivo desaparece en la práctica.",
+        "promise": "El paquete incluye una norma que prohíbe a los comercios rechazar el efectivo.",
+        "reality": "El mismo paquete obliga a la mayoría de los comercios a aceptar el euro digital. El efectivo lo protege un reglamento, y otro reglamento puede retirar esa protección."
       }
     ]
   },
@@ -156,12 +199,12 @@
       {
         "number": "PASO 2",
         "title": "Compra una pequeña cantidad (prueba)",
-        "description": "50-100 € para verificar el proceso. Idealmente en Bitcoinmate - no compres en exchanges (por KYC)."
+        "description": "50-100 € para verificar el proceso. Idealmente P2P, sin KYC. Ven a un meetup de Bitcoin cerca de ti."
       },
       {
         "number": "PASO 3",
         "title": "Compra Hardware Wallet",
-        "description": "Trezor, Coldcard (50-150 €). Nunca dejes Bitcoin en un exchange. \"Not your keys, not your coins.\""
+        "description": "<a href='https://trezor.io' target='_blank' rel='noopener'>Trezor</a> (50-150 €). Nunca dejes Bitcoin en un exchange e, idealmente, tampoco compres allí. \"Not your keys, not your coins.\""
       },
       {
         "number": "PASO 4",
@@ -171,7 +214,7 @@
       {
         "number": "PASO 5",
         "title": "Estrategia DCA",
-        "description": "Dollar Cost Averaging. Compra regularmente una pequeña cantidad (50 € semanales). Mantén a largo plazo (más de 5 años). HODL."
+        "description": "Dollar Cost Averaging. Compra regularmente una pequeña cantidad (50 € semanales). Mantén a largo plazo (más de 5 años). HODL. Mira <a href='https://dca.dvadsatjeden.org' target='_blank' rel='noopener'>dca.dvadsatjeden.org</a>."
       },
       {
         "number": "PASO 6",
@@ -191,7 +234,7 @@
     "bitcoinLine": "Bitcoin dice: \"Verifícalo tú mismo.\"",
     "actionText": "Da el primer paso hoy. Mientras aún puedas.",
     "button": "Empieza ahora ₿",
-    "footer": "Comparte • Imprime • Distribuye | Open-source • 2025"
+    "footer": "Comparte • Imprime • Distribuye | Open-source • 2026"
   },
   "share": {
     "title": "Compartir",
@@ -231,7 +274,23 @@
     "noActivity": "Sin actividad",
     "lastUpdated": "Última actualización",
     "changelogTitle": "Cambios en los datos del mapa",
-    "changelogEmpty": "Aún no hay cambios registrados."
+    "changelogEmpty": "Aún no hay cambios registrados.",
+    "title": "CBDC en el mundo",
+    "loading": "Cargando datos de CBDC...",
+    "people": "habitantes",
+    "launchedIn": "Lanzado",
+    "since": "Desde",
+    "features": "Características",
+    "threats": "Amenazas a la privacidad",
+    "officialSite": "Sitio oficial",
+    "dataSource": "Fuente de datos",
+    "scrollHint": "Usa CTRL + rueda para hacer zoom",
+    "risk": {
+      "low": "RIESGO BAJO",
+      "medium": "RIESGO MEDIO",
+      "high": "RIESGO ALTO",
+      "extreme": "RIESGO EXTREMO"
+    }
   },
   "news": {
     "title": "Últimas noticias",
@@ -243,5 +302,102 @@
     "globalNews": "Noticias globales",
     "noNewsFound": "No se encontraron noticias locales sobre CBDC.",
     "switchToGlobal": "Cambiar a noticias globales"
+  },
+  "cases": {
+    "title": "YA HA PASADO",
+    "subtitle": "No son teorías. Cinco casos, cada uno con su fuente.",
+    "quote": "La diferencia clave con la CBDC es que el banco central tendrá control absoluto sobre las reglas y regulaciones que determinarán el uso de esa expresión del pasivo del banco central, y además tendremos la tecnología para hacerlo cumplir.",
+    "quoteAuthor": "Agustín Carstens, entonces director general del Banco de Pagos Internacionales (BPI), en un evento del FMI",
+    "threatLabel": "Amenaza",
+    "showOnMap": "Ver en el mapa",
+    "source": "Fuente",
+    "faqTeaser": "¿Has oído «aquí no pasará» o «pero si es voluntario»?",
+    "faqLink": "Objeciones y respuestas",
+    "items": [
+      {
+        "country": "China",
+        "when": "2020",
+        "tag": "CBDC",
+        "title": "Dinero con fecha de caducidad",
+        "text": "En Shenzhen, 50 000 ganadores de un sorteo recibieron 200 yuanes digitales cada uno. Solo podían gastarlos durante una semana y solo en tiendas seleccionadas de un distrito. Lo que sobró lo recuperó el sistema."
+      },
+      {
+        "country": "Nigeria",
+        "when": "2022",
+        "tag": "CBDC y efectivo",
+        "title": "Límite al efectivo cuando nadie quería la CBDC",
+        "text": "Según estimaciones, menos del 0,5 % de la población usaba la eNaira. En diciembre de 2022 el banco central limitó las retiradas de efectivo a 100 000 nairas por semana, con un máximo de 20 000 al día en cajeros (unos 45 dólares). Justificó la medida en parte por el impulso a la eNaira. Más tarde subió el límite."
+      },
+      {
+        "country": "Brasil",
+        "when": "2023",
+        "tag": "CBDC",
+        "title": "La congelación, en el propio código",
+        "text": "Cuando el banco central publicó el código del piloto del real digital, un desarrollador encontró funciones para congelar fondos y reducir saldos. El banco central confirmó que estaban en la versión de prueba."
+      },
+      {
+        "country": "Canadá",
+        "when": "2022",
+        "tag": "Cuentas bancarias",
+        "title": "Cuentas congeladas de personas vinculadas a una protesta",
+        "text": "Durante la protesta de los camioneros el gobierno invocó la Ley de Emergencias y los bancos congelaron las cuentas de personas vinculadas a la protesta, incluidas cuentas conjuntas y familiares. El Tribunal Federal en 2024 y el Tribunal de Apelación en 2026 dictaminaron que fue injustificado. No era una CBDC. Bastaron las cuentas corrientes."
+      },
+      {
+        "country": "Unión Europea",
+        "when": "2027",
+        "tag": "Efectivo",
+        "title": "Un tope a los pagos en efectivo",
+        "text": "Desde el 10 de julio de 2027 estará prohibido en toda la UE pagar a comercios más de 10 000 € en efectivo. Los Estados miembros pueden fijar un límite menor. No es una propuesta: el reglamento se aprobó en 2024."
+      }
+    ]
+  },
+  "faq": {
+    "meta": {
+      "title": "Euro digital: objeciones y respuestas | CBDC vs Bitcoin",
+      "description": "¿Es voluntario el euro digital? ¿Verá el BCE mis pagos? ¿Seguirá el efectivo? Respuestas a las objeciones más habituales, con fuentes."
+    },
+    "title": "Objeciones y respuestas",
+    "intro": "Lo que la gente dice sobre el euro digital y por qué no basta.",
+    "back": "Volver a la página principal",
+    "casesLink": "Ver los casos reales",
+    "sources": "Fuentes",
+    "items": [
+      {
+        "q": "Pero si es voluntario.",
+        "a": "Para ti, hoy, sí. Para los comercios no: la mayoría tendrá que aceptarlo. Lo voluntario es un ajuste que vale hasta que alguien lo cambia. La eNaira de Nigeria también era voluntaria y, cuando la gente no la quiso, el banco central limitó las retiradas de efectivo."
+      },
+      {
+        "q": "Ya pago con tarjeta. ¿Cuál es la diferencia?",
+        "a": "Hoy tu dinero está en uno de muchos bancos. Puedes irte a la competencia o sacar efectivo. El euro digital tiene un solo emisor y unas mismas reglas para toda la zona euro. El límite de tenencia lo fijará el BCE para todos a la vez. La tarjeta es un producto del banco; la CBDC es infraestructura del banco central."
+      },
+      {
+        "q": "El BCE no verá quién soy.",
+        "a": "Esa es la promesa de hoy. Los pagos online pasarán por un proveedor que te conoce y por una cuenta vinculada a tu banco. Quién puede ver los datos lo decide un reglamento. Y un reglamento se cambia con una votación, no con tu consentimiento."
+      },
+      {
+        "q": "No será dinero programable.",
+        "a": "Eso dice la propuesta. Pero también prevé pagos condicionados y un límite de cuántos euros digitales puedes tener. Un límite es una regla escrita en el sistema. China ya repartió yuanes digitales que caducaban a la semana."
+      },
+      {
+        "q": "Un límite de 3 000 € no me afecta.",
+        "a": "No se trata de la cifra. Se trata de que sobre tu dinero hay un límite que fija otro. La cifra exacta aún no está decidida; la fijará el BCE y el techo puede cambiarse cada dos años. A las empresas se les puede poner cero."
+      },
+      {
+        "q": "El efectivo se queda de todos modos.",
+        "a": "El paquete de hoy protege el efectivo. Pero desde julio de 2027 la UE limita a 10 000 € los pagos en efectivo a comercios, y la mayoría de los comercios tendrá que aceptar el euro digital. La protección del efectivo es una norma como cualquier otra: se puede cambiar."
+      },
+      {
+        "q": "Quien no hace nada malo no tiene nada que temer.",
+        "a": "En Canadá, en 2022, se congelaron cuentas de personas vinculadas a una protesta, incluidas cuentas conjuntas y familiares. Solo años después los tribunales dictaminaron que fue injustificado. Qué es «malo» lo decide quien esté en el poder."
+      },
+      {
+        "q": "Bitcoin también es rastreable y volátil.",
+        "a": "Sí. Las transacciones son públicas y la privacidad exige buenos hábitos. El precio se mueve mucho a corto plazo. La diferencia está en otra parte: ningún banco central ni gobierno puede cambiar las reglas de Bitcoin, y nadie puede congelar el bitcoin que guardas en tu propio monedero."
+      },
+      {
+        "q": "¿Cuándo llega?",
+        "a": "El acuerdo provisional es del 10 de diciembre de 2026. Después vienen las votaciones formales del Parlamento y el Consejo, un piloto del BCE desde el segundo semestre de 2027 y al menos 24 meses de preparación tras la decisión del BCE. Es decir, hacia 2029 como muy pronto."
+      }
+    ]
   }
 }
