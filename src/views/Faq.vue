@@ -25,9 +25,11 @@
           <li><a :href="EU_SOURCES.council" target="_blank" rel="noopener">{{ t('timeline.sourceCouncil') }}</a></li>
           <li><a :href="EU_SOURCES.parliament" target="_blank" rel="noopener">{{ t('timeline.sourceParliament') }}</a></li>
           <li><a :href="EU_SOURCES.proposal" target="_blank" rel="noopener">{{ t('threats.sourceProposal') }}</a></li>
-          <li v-for="(item, i) in CASES" :key="item.mapId">
-            <a :href="item.sourceUrl" target="_blank" rel="noopener">{{ t(`cases.items[${i}].country`) }}: {{ item.sourceLabel }}</a>
-          </li>
+          <template v-for="(item, i) in CASES" :key="item.mapId">
+            <li v-for="source in item.sources" :key="source.url">
+              <a :href="source.url" target="_blank" rel="noopener">{{ t(`cases.items[${i}].country`) }}: {{ source.label }}</a>
+            </li>
+          </template>
         </ul>
       </div>
     </main>

@@ -100,13 +100,13 @@
       <div class="country-header">
         <span class="flag">{{ selectedCountry.flag }}</span>
         <div>
-          <h3>{{ selectedCountry.name }}</h3>
+          <h3>{{ tr(selectedCountry.name) }}</h3>
           <p class="population">{{ formatPopulation(selectedCountry.population) }} {{ t('map.people') }}</p>
         </div>
       </div>
 
       <div class="cbdc-name">
-        <h4>{{ selectedCountry.cbdcName }}</h4>
+        <h4>{{ tr(selectedCountry.cbdcName) }}</h4>
         <div class="status-badges">
           <span :class="['status-badge', selectedCountry.status]">
             {{ getStatusLabel(selectedCountry.status) }}
@@ -120,19 +120,19 @@
         </p>
       </div>
 
-      <p class="description">{{ selectedCountry.description }}</p>
+      <p class="description">{{ tr(selectedCountry.description) }}</p>
 
       <div class="section-tracker">
         <h5>✅ {{ t('map.features') }}</h5>
         <ul>
-          <li v-for="feature in selectedCountry.features" :key="feature">{{ feature }}</li>
+          <li v-for="feature in selectedCountry.features" :key="feature">{{ tr(feature) }}</li>
         </ul>
       </div>
 
       <div class="section-tracker threats">
         <h5>⚠️ {{ t('map.threats') }}</h5>
         <ul>
-          <li v-for="threat in selectedCountry.threats" :key="threat">&nbsp;{{ threat }}</li>
+          <li v-for="threat in selectedCountry.threats" :key="threat">&nbsp;{{ tr(threat) }}</li>
         </ul>
       </div>
 
@@ -180,11 +180,35 @@ const statusColors = {
 
 const getStatusLabel = (status) => t(`map.${status}`)
 
+// "223M" in English, "223 mil." in Slovak, "223 Mio." in German
 const formatPopulation = (pop) => {
-  if (pop >= 1000000000) return (pop / 1000000000).toFixed(1) + 'B'
-  if (pop >= 1000000) return (pop / 1000000).toFixed(1) + 'M'
-  if (pop >= 1000) return (pop / 1000).toFixed(0) + 'K'
-  return pop.toString()
+  try {
+    return new Intl.NumberFormat(locale.value, { notation: 'compact', maximumFractionDigits: 1 }).format(pop)
+  } catch {
+    return pop.toString()
+  }
+}
+
+// Country texts in cbdc-data.json are English. Each other language has a dictionary
+// "English text" -> "translation" in src/locales/map/, loaded only when that language is shown.
+// A text missing from the dictionary stays in English (see scripts/check-map-i18n.mjs).
+const mapDictLoaders = import.meta.glob('../locales/map/*.json', { import: 'default' })
+const mapDict = ref({})
+const tr = (text) => mapDict.value[text] || text
+
+const loadMapDict = async (lang) => {
+  const loader = mapDictLoaders[`../locales/map/${lang}.json`]
+  let dict = {}
+  if (loader) {
+    try {
+      dict = await loader()
+    } catch (error) {
+      console.error('Error loading map translations:', error)
+    }
+  }
+  if (lang !== locale.value) return // the language changed again while loading
+  mapDict.value = dict
+  updateMarkers() // marker tooltips contain country names
 }
 
 const filteredCountries = computed(() => {
@@ -317,7 +341,7 @@ const updateMarkers = () => {
     }).addTo(map)
 
     marker.on('click', () => { selectedCountry.value = country })
-    marker.bindTooltip(`<b>${country.flag} ${country.name}</b><br>${country.cbdcName}`, { direction: 'top' })
+    marker.bindTooltip(`<b>${country.flag} ${tr(country.name)}</b><br>${tr(country.cbdcName)}`, { direction: 'top' })
     markers.push(marker)
   })
 }
@@ -354,6 +378,8 @@ watch(focusRequest, (req) => {
 watch(filterStatus, () => {
   updateMarkers()
 })
+
+watch(locale, loadMapDict, { immediate: true })
 </script>
 
 <style scoped>

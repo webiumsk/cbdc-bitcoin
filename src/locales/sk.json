@@ -41,7 +41,7 @@
     "sourceParliament": "Európsky parlament",
     "items": [
       {
-        "date": "Jún 2023",
+        "date": "28. 6. 2023",
         "title": "Návrh Európskej komisie",
         "description": "Komisia predkladá návrh nariadenia o digitálnom eure. Oficiálne \"len možnosť\"."
       },
@@ -122,6 +122,7 @@
     "note": "Sľub dnešných politikov nie je záruka do budúcna. Pravidlá CBDC určuje ten, kto ju vydáva, a môže ich zmeniť.",
     "sources": "Zdroje",
     "sourceProposal": "Návrh nariadenia (EUR-Lex)",
+    "faqLink": "Nepresvedčilo ťa to? Pozri námietky a odpovede",
     "items": [
       {
         "number": "01",
@@ -307,10 +308,11 @@
     "title": "UŽ SA TO STALO",
     "subtitle": "Nie sú to teórie. Päť prípadov, každý so zdrojom.",
     "quote": "Kľúčový rozdiel pri CBDC je, že centrálna banka bude mať absolútnu kontrolu nad pravidlami a predpismi, ktoré určia používanie tohto záväzku centrálnej banky, a budeme mať aj technológiu, ako to vynútiť.",
-    "quoteAuthor": "Agustín Carstens, vtedajší generálny riaditeľ Banky pre medzinárodné zúčtovanie (BIS), na podujatí MMF",
+    "quoteAuthor": "Agustín Carstens, vtedajší generálny riaditeľ Banky pre medzinárodné zúčtovanie (BIS), na seminári MMF 19. októbra 2020",
     "threatLabel": "Hrozba",
     "showOnMap": "Ukázať na mape",
     "source": "Zdroj",
+    "sources": "Zdroje",
     "faqTeaser": "Počul si „to sa u nás nestane“ alebo „veď je to dobrovoľné“?",
     "faqLink": "Námietky a odpovede",
     "items": [
@@ -326,14 +328,14 @@
         "when": "2022",
         "tag": "CBDC a hotovosť",
         "title": "Limit na hotovosť, keď CBDC nikto nechcel",
-        "text": "eNairu podľa odhadov používalo menej ako 0,5 % ľudí. V decembri 2022 centrálna banka obmedzila výbery hotovosti na 100 000 nair týždenne, z bankomatu najviac 20 000 denne (asi 45 dolárov). Opatrenie zdôvodnila aj podporou eNairy. Limit neskôr zvýšila."
+        "text": "Podľa hodnotenia MMF po prvom roku sa 98,5 % peňaženiek eNairy v bežnom týždni nepoužilo ani raz. V decembri 2022 centrálna banka obmedzila výbery hotovosti na 100 000 nair týždenne, z bankomatu najviac 20 000 denne (asi 45 dolárov), a bankám uložila nabádať klientov na iné kanály vrátane eNairy. Po pripomienkach limit ešte pred účinnosťou zvýšila na 500 000 nair týždenne."
       },
       {
         "country": "Brazília",
         "when": "2023",
         "tag": "CBDC",
         "title": "Zmrazenie účtu priamo v kóde",
-        "text": "Keď centrálna banka zverejnila kód pilotu digitálneho realu, vývojár v ňom našiel funkcie na zmrazenie prostriedkov a zníženie zostatku. Centrálna banka potvrdila, že v testovacej verzii sú."
+        "text": "Centrálna banka zverejnila kód pilotu digitálneho realu na GitHube. V kontrakte digitálneho realu sú funkcie na zmrazenie zostatku, presun peňazí z cudzej adresy a ich zničenie. Podľa dokumentácie ide o testovacie prostredie, ktoré sa môže meniť."
       },
       {
         "country": "Kanada",

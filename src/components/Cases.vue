@@ -7,7 +7,10 @@
       <blockquote>“{{ t('cases.quote') }}”</blockquote>
       <figcaption>
         {{ t('cases.quoteAuthor') }}
-        · <a :href="QUOTE_SOURCE_URL" target="_blank" rel="noopener">{{ t('cases.source') }}</a>
+        · {{ t('cases.sources') }}:
+        <template v-for="(source, k) in QUOTE_SOURCES" :key="source.url">
+          <a :href="source.url" target="_blank" rel="noopener">{{ source.label }}</a><template v-if="k < QUOTE_SOURCES.length - 1">, </template>
+        </template>
       </figcaption>
     </figure>
 
@@ -25,7 +28,12 @@
           {{ t(`threats.items[${item.threat}].title`) }}
         </p>
         <footer class="case-foot">
-          <a :href="item.sourceUrl" target="_blank" rel="noopener">{{ t('cases.source') }}: {{ item.sourceLabel }}</a>
+          <p class="case-sources">
+            {{ t(item.sources.length > 1 ? 'cases.sources' : 'cases.source') }}:
+            <template v-for="(source, k) in item.sources" :key="source.url">
+              <a :href="source.url" target="_blank" rel="noopener">{{ source.label }}</a><template v-if="k < item.sources.length - 1">, </template>
+            </template>
+          </p>
           <button type="button" class="case-map-btn" @click="focusCountry(item.mapId)">
             🌍 {{ t('cases.showOnMap') }}
           </button>
@@ -44,7 +52,7 @@
 
 <script setup>
 import { useI18n } from 'vue-i18n'
-import { CASES, QUOTE_SOURCE_URL } from '../data/site'
+import { CASES, QUOTE_SOURCES } from '../data/site'
 import { focusCountry } from '../mapFocus'
 
 const { t, locale } = useI18n()

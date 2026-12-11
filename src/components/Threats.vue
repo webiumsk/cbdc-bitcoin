@@ -22,13 +22,16 @@
       <a href="https://www.europarl.europa.eu/legislative-train/theme-an-economy-that-works-for-people/file-digital-euro" target="_blank" rel="noopener">{{ t('timeline.sourceParliament') }}</a>,
       <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023PC0369" target="_blank" rel="noopener">{{ t('threats.sourceProposal') }}</a>
     </p>
+    <p class="threats-faq">
+      <router-link :to="{ name: `faq-${locale}` }">{{ t('threats.faqLink') }} →</router-link>
+    </p>
   </div>
 </template>
 
 <script setup>
 import { useI18n } from 'vue-i18n'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 
 // One index per entry in `threats.items` of the locale files.
 const threatIndexes = [0, 1, 2, 3]

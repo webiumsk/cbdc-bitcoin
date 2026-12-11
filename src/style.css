@@ -466,6 +466,25 @@ p {
   color: #bdc3c7;
 }
 
+.threats-faq {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.threats-faq a {
+  color: #f39c12;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(243, 156, 18, 0.5);
+  transition: all 0.3s;
+}
+
+.threats-faq a:hover {
+  color: #e67e22;
+  border-bottom-color: #e67e22;
+}
+
 /* === CASES ("It has already happened") === */
 .cases {
   background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
@@ -580,6 +599,12 @@ p {
   margin-top: auto;
   padding-top: 18px;
   font-size: 0.9rem;
+}
+
+.case-sources {
+  flex: 1 1 100%;
+  margin: 0;
+  line-height: 1.6;
 }
 
 .case-map-btn {

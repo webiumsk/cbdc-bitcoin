@@ -41,7 +41,7 @@
     "sourceParliament": "European Parliament",
     "items": [
       {
-        "date": "June 2023",
+        "date": "28 Jun 2023",
         "title": "European Commission proposal",
         "description": "The Commission tables the digital euro regulation. Officially \"just an option\"."
       },
@@ -122,6 +122,7 @@
     "note": "A promise made by today's politicians is no guarantee for the future. The rules of a CBDC are set by its issuer, and the issuer can change them.",
     "sources": "Sources",
     "sourceProposal": "Proposed regulation (EUR-Lex)",
+    "faqLink": "Not convinced? See the objections and answers",
     "items": [
       {
         "number": "01",
@@ -318,11 +319,12 @@
   "cases": {
     "title": "IT HAS ALREADY HAPPENED",
     "subtitle": "These are not theories. Five cases, each with a source.",
-    "quote": "The key difference with the CBDC is the central bank will have absolute control on the rules and regulations that will determine the use of that expression of central bank liability, and also we will have the technology to enforce that.",
-    "quoteAuthor": "Agustín Carstens, then General Manager of the Bank for International Settlements (BIS), at an IMF event",
+    "quote": "The key difference with the CBDC is that the central bank will have absolute control on the rules and regulations that will determine the use of that expression of central bank liability. And also, we will have the technology to enforce that.",
+    "quoteAuthor": "Agustín Carstens, then General Manager of the Bank for International Settlements (BIS), at an IMF seminar on 19 October 2020",
     "threatLabel": "Threat",
     "showOnMap": "Show on the map",
     "source": "Source",
+    "sources": "Sources",
     "faqTeaser": "Heard \"it will never happen here\" or \"but it is voluntary\"?",
     "faqLink": "Objections and answers",
     "items": [
@@ -338,14 +340,14 @@
         "when": "2022",
         "tag": "CBDC and cash",
         "title": "A cash limit when nobody wanted the CBDC",
-        "text": "By estimates, fewer than 0.5% of people used the eNaira. In December 2022 the central bank capped cash withdrawals at 100,000 naira a week, with at most 20,000 a day from ATMs (about 45 dollars). It justified the measure partly by promoting the eNaira. The limit was raised later."
+        "text": "An IMF review after the first year found that 98.5% of eNaira wallets were not used even once in a given week. In December 2022 the central bank capped cash withdrawals at 100,000 naira a week, with at most 20,000 a day from ATMs (about 45 dollars), and told banks to encourage customers to use other channels, including the eNaira. After feedback it raised the limit to 500,000 naira a week before it took effect."
       },
       {
         "country": "Brazil",
         "when": "2023",
         "tag": "CBDC",
         "title": "Freezing built into the code",
-        "text": "When the central bank published the code of its digital real pilot, a developer found functions to freeze funds and to reduce balances. The central bank confirmed they were in the test version."
+        "text": "The central bank published the code of its digital real pilot on GitHub. The digital real contract includes functions to freeze a balance, to move money out of someone else's address and to burn it. The documentation says it is a test environment that may change."
       },
       {
         "country": "Canada",

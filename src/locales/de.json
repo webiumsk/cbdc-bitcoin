@@ -41,7 +41,7 @@
     "sourceParliament": "Europäisches Parlament",
     "items": [
       {
-        "date": "Juni 2023",
+        "date": "28.06.2023",
         "title": "Vorschlag der EU-Kommission",
         "description": "Die Kommission legt die Verordnung zum digitalen Euro vor. Offiziell \"nur eine Option\"."
       },
@@ -122,6 +122,7 @@
     "note": "Ein Versprechen heutiger Politiker ist keine Garantie für die Zukunft. Die Regeln einer CBDC legt fest, wer sie ausgibt, und er kann sie ändern.",
     "sources": "Quellen",
     "sourceProposal": "Verordnungsvorschlag (EUR-Lex)",
+    "faqLink": "Nicht überzeugt? Einwände und Antworten ansehen",
     "items": [
       {
         "number": "01",
@@ -307,10 +308,11 @@
     "title": "ES IST BEREITS PASSIERT",
     "subtitle": "Das sind keine Theorien. Fünf Fälle, jeder mit Quelle.",
     "quote": "Der entscheidende Unterschied bei der CBDC ist, dass die Zentralbank die absolute Kontrolle über die Regeln und Vorschriften haben wird, die die Verwendung dieser Zentralbankverbindlichkeit bestimmen, und wir werden auch die Technologie haben, um das durchzusetzen.",
-    "quoteAuthor": "Agustín Carstens, damals Generaldirektor der Bank für Internationalen Zahlungsausgleich (BIZ), bei einer IWF-Veranstaltung",
+    "quoteAuthor": "Agustín Carstens, damals Generaldirektor der Bank für Internationalen Zahlungsausgleich (BIZ), bei einem IWF-Seminar am 19. Oktober 2020",
     "threatLabel": "Bedrohung",
     "showOnMap": "Auf der Karte zeigen",
     "source": "Quelle",
+    "sources": "Quellen",
     "faqTeaser": "Schon gehört: „Bei uns passiert das nicht“ oder „Es ist doch freiwillig“?",
     "faqLink": "Einwände und Antworten",
     "items": [
@@ -326,14 +328,14 @@
         "when": "2022",
         "tag": "CBDC und Bargeld",
         "title": "Bargeldlimit, als niemand die CBDC wollte",
-        "text": "Schätzungen zufolge nutzten weniger als 0,5 % der Menschen die eNaira. Im Dezember 2022 begrenzte die Zentralbank Bargeldabhebungen auf 100.000 Naira pro Woche, am Geldautomaten höchstens 20.000 pro Tag (rund 45 Dollar). Sie begründete das auch mit der Förderung der eNaira. Später hob sie das Limit an."
+        "text": "Laut einer IWF-Auswertung nach dem ersten Jahr wurden 98,5 % der eNaira-Wallets in einer beliebigen Woche kein einziges Mal genutzt. Im Dezember 2022 begrenzte die Zentralbank Bargeldabhebungen auf 100.000 Naira pro Woche, am Geldautomaten höchstens 20.000 pro Tag (rund 45 Dollar), und wies die Banken an, Kunden zu anderen Kanälen zu ermutigen, darunter die eNaira. Nach Rückmeldungen hob sie das Limit noch vor Inkrafttreten auf 500.000 Naira pro Woche an."
       },
       {
         "country": "Brasilien",
         "when": "2023",
         "tag": "CBDC",
         "title": "Einfrieren direkt im Code",
-        "text": "Als die Zentralbank den Code ihres Pilotprojekts zum digitalen Real veröffentlichte, fand ein Entwickler darin Funktionen zum Einfrieren von Guthaben und zum Verringern von Salden. Die Zentralbank bestätigte, dass sie in der Testversion enthalten sind."
+        "text": "Die Zentralbank veröffentlichte den Code ihres Pilotprojekts zum digitalen Real auf GitHub. Der Smart Contract des digitalen Real enthält Funktionen, um Guthaben einzufrieren, Geld von einer fremden Adresse zu verschieben und es zu vernichten. Laut Dokumentation handelt es sich um eine Testumgebung, die sich noch ändern kann."
       },
       {
         "country": "Kanada",

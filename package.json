@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "generate:sitemap": "node sitemap-generator.js",
-    "prebuild": "npm run generate:sitemap",
+    "prebuild": "npm run generate:sitemap && npm run check:map-i18n",
     "dev": "vite",
     "build": "vite build",
     "postbuild": "node scripts/localize-html.mjs",
     "preview": "vite preview",
-    "update:data": "node scripts/ingest.mjs && node scripts/build-cbdc-data.mjs",
+    "update:data": "node scripts/ingest.mjs && node scripts/build-cbdc-data.mjs && npm run check:map-i18n",
+    "check:map-i18n": "node scripts/check-map-i18n.mjs",
     "research:sources": "node scripts/research-sources.mjs"
   },
   "dependencies": {

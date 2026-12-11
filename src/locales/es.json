@@ -41,7 +41,7 @@
     "sourceParliament": "Parlamento Europeo",
     "items": [
       {
-        "date": "Junio 2023",
+        "date": "28 jun 2023",
         "title": "Propuesta de la Comisión Europea",
         "description": "La Comisión presenta el reglamento del euro digital. Oficialmente \"solo una opción\"."
       },
@@ -122,6 +122,7 @@
     "note": "La promesa de los políticos de hoy no garantiza nada para el futuro. Las reglas de una CBDC las fija quien la emite, y puede cambiarlas.",
     "sources": "Fuentes",
     "sourceProposal": "Propuesta de reglamento (EUR-Lex)",
+    "faqLink": "¿No te convence? Mira las objeciones y respuestas",
     "items": [
       {
         "number": "01",
@@ -307,10 +308,11 @@
     "title": "YA HA PASADO",
     "subtitle": "No son teorías. Cinco casos, cada uno con su fuente.",
     "quote": "La diferencia clave con la CBDC es que el banco central tendrá control absoluto sobre las reglas y regulaciones que determinarán el uso de esa expresión del pasivo del banco central, y además tendremos la tecnología para hacerlo cumplir.",
-    "quoteAuthor": "Agustín Carstens, entonces director general del Banco de Pagos Internacionales (BPI), en un evento del FMI",
+    "quoteAuthor": "Agustín Carstens, entonces director general del Banco de Pagos Internacionales (BPI), en un seminario del FMI el 19 de octubre de 2020",
     "threatLabel": "Amenaza",
     "showOnMap": "Ver en el mapa",
     "source": "Fuente",
+    "sources": "Fuentes",
     "faqTeaser": "¿Has oído «aquí no pasará» o «pero si es voluntario»?",
     "faqLink": "Objeciones y respuestas",
     "items": [
@@ -326,14 +328,14 @@
         "when": "2022",
         "tag": "CBDC y efectivo",
         "title": "Límite al efectivo cuando nadie quería la CBDC",
-        "text": "Según estimaciones, menos del 0,5 % de la población usaba la eNaira. En diciembre de 2022 el banco central limitó las retiradas de efectivo a 100 000 nairas por semana, con un máximo de 20 000 al día en cajeros (unos 45 dólares). Justificó la medida en parte por el impulso a la eNaira. Más tarde subió el límite."
+        "text": "Según una evaluación del FMI tras el primer año, el 98,5 % de los monederos de eNaira no se usó ni una sola vez en una semana cualquiera. En diciembre de 2022 el banco central limitó las retiradas de efectivo a 100 000 nairas por semana, con un máximo de 20 000 al día en cajeros (unos 45 dólares), y pidió a los bancos que animaran a los clientes a usar otros canales, incluida la eNaira. Tras los comentarios recibidos, subió el límite a 500 000 nairas por semana antes de que entrara en vigor."
       },
       {
         "country": "Brasil",
         "when": "2023",
         "tag": "CBDC",
         "title": "La congelación, en el propio código",
-        "text": "Cuando el banco central publicó el código del piloto del real digital, un desarrollador encontró funciones para congelar fondos y reducir saldos. El banco central confirmó que estaban en la versión de prueba."
+        "text": "El banco central publicó en GitHub el código del piloto del real digital. El contrato del real digital incluye funciones para congelar saldos, mover dinero desde una dirección ajena y destruirlo. Según la documentación, se trata de un entorno de pruebas que puede cambiar."
       },
       {
         "country": "Canadá",
