@@ -14,33 +14,29 @@ import { useRoute } from 'vue-router'
 import { useHead } from '@vueuse/head'
 import LanguageSwitcher from './components/LanguageSwitcher.vue'
 import BackToTop from './components/BackToTop.vue'
+import { LANGUAGES, urlFor } from './data/site'
 //import TrackerFloatingButton from './components/TrackerFloatingButton.vue'
 
 const { t, locale } = useI18n()
 const route = useRoute()
 
 const siteData = computed(() => {
-  const baseUrl = 'https://cbdc.icu'
-  const currentLocale = locale.value
   const ogImage = 'https://cbdc.icu/cbdc-vs-btc.jpg'
-  let url = baseUrl
-  let ogLocale = 'en_US' // Default EN
-  
-  if (currentLocale === 'sk') {
-    url = `${baseUrl}/sk`
-    ogLocale = 'sk_SK'
-  } else if (currentLocale === 'es') {
-    url = `${baseUrl}/es`
-    ogLocale = 'es_ES'
-  } else if (currentLocale === 'de') {
-    url = `${baseUrl}/de`
-    ogLocale = 'de_DE'
-  }
-  
+  const page = route.meta.page || 'home'
+  const url = urlFor(locale.value, page)
+  const ogLocale = LANGUAGES.find((l) => l.code === locale.value)?.ogLocale || 'en_US'
+
+  // The FAQ page has its own title and description; everything else uses the home page texts.
+  const isFaq = page === 'faq'
+  const title = isFaq ? t('faq.meta.title') : t('meta.title')
+  const description = isFaq ? t('faq.meta.description') : t('meta.description')
+  const ogTitle = isFaq ? t('faq.meta.title') : t('meta.ogTitle')
+  const ogDescription = isFaq ? t('faq.meta.description') : t('meta.ogDescription')
+
   return {
-    title: t('meta.title'),
+    title,
     meta: [
-      { name: 'description', content: t('meta.description') },
+      { name: 'description', content: description },
       { name: 'keywords', content: 'CBDC, Bitcoin, digital euro, ECB, financial freedom, decentralization, cryptocurrency, digitálne euro, finančná sloboda, kryptomeny, euro digital, digitaler euro' },
       
       // Open Graph
@@ -48,8 +44,8 @@ const siteData = computed(() => {
       { property: 'og:image', content: ogImage },
       { property: 'og:site_name', content: 'CBDC.icu' },
       { property: 'og:url', content: url },
-      { property: 'og:title', content: t('meta.ogTitle') },
-      { property: 'og:description', content: t('meta.ogDescription') },
+      { property: 'og:title', content: ogTitle },
+      { property: 'og:description', content: ogDescription },
       { property: 'og:locale', content: ogLocale },
       { property: 'og:image:secure_url', content: ogImage },
       { property: 'og:image:type', content: 'image/jpeg' },
@@ -60,18 +56,15 @@ const siteData = computed(() => {
       // Twitter Card
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:url', content: url },
-      { name: 'twitter:title', content: t('meta.ogTitle') },
-      { name: 'twitter:description', content: t('meta.ogDescription') },
+      { name: 'twitter:title', content: ogTitle },
+      { name: 'twitter:description', content: ogDescription },
       { name: 'twitter:image', content: ogImage },
       { name: 'twitter:image:alt', content: t('meta.imageAlt') },
     ],
     link: [
       { rel: 'canonical', href: url },
-      { rel: 'alternate', hreflang: 'en', href: baseUrl },
-      { rel: 'alternate', hreflang: 'sk', href: `${baseUrl}/sk` },
-      { rel: 'alternate', hreflang: 'es', href: `${baseUrl}/es` },
-      { rel: 'alternate', hreflang: 'de', href: `${baseUrl}/de` },
-      { rel: 'alternate', hreflang: 'x-default', href: baseUrl },
+      ...LANGUAGES.map((l) => ({ rel: 'alternate', hreflang: l.code, href: urlFor(l.code, page) })),
+      { rel: 'alternate', hreflang: 'x-default', href: urlFor('en', page) },
     ]
   }
 })

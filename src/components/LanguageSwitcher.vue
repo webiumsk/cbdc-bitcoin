@@ -8,7 +8,7 @@
       <router-link
         v-for="lang in languages"
         :key="lang.code"
-        :to="lang.path"
+        :to="{ name: `${currentPage}-${lang.code}` }"
         class="lang-option"
         @click.stop="closeDropdown"
       >
@@ -21,17 +21,17 @@
 <script setup>
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { useRoute } from 'vue-router'
+import { LANGUAGES } from '../data/site'
 
 const { locale } = useI18n()
+const route = useRoute()
+// Stay on the same page (home, faq) when the language changes
+const currentPage = computed(() => route.meta.page || 'home')
 const currentLocale = computed(() => locale.value)
 const isOpen = ref(false)
 
-const languages = [
-  { code: 'en', flag: '🇬🇧', path: '/' },
-  { code: 'sk', flag: '🇸🇰', path: '/sk' },
-  { code: 'es', flag: '🇪🇸', path: '/es' },
-  { code: 'de', flag: '🇩🇪', path: '/de' }
-]
+const languages = LANGUAGES
 
 const getCurrentFlag = () => {
   const lang = languages.find(l => l.code === currentLocale.value)

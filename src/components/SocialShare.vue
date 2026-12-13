@@ -50,17 +50,12 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { urlFor } from '../data/site'
 
 const { t, locale } = useI18n()
 
-const currentUrl = computed(() => {
-  const baseUrl = 'https://cbdc.icu'
-  const lang = locale.value
-  if (lang === 'en') return `${baseUrl}/en`
-  if (lang === 'es') return `${baseUrl}/es`
-  if (lang === 'de') return `${baseUrl}/de`
-  return baseUrl
-})
+// Share the page in the language the visitor is reading
+const currentUrl = computed(() => urlFor(locale.value))
 
 const shareText = computed(() => t('share.text'))
 

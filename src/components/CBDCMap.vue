@@ -3,12 +3,12 @@
     <!-- Loading -->
     <div v-if="loading" class="loading">
       <div class="spinner"></div>
-      <p>Loading CBDC data...</p>
+      <p>{{ t('map.loading') }}</p>
     </div>
 
     <!-- Map -->
     <template v-if="!loading">
-      <h2>🌍 CBDC World Tracker</h2>
+      <h2>🌍 {{ t('map.title') }}</h2>
 
       <!-- Stats -->
       <div class="stats-grid">
@@ -100,44 +100,44 @@
       <div class="country-header">
         <span class="flag">{{ selectedCountry.flag }}</span>
         <div>
-          <h3>{{ selectedCountry.name }}</h3>
-          <p class="population">{{ formatPopulation(selectedCountry.population) }} people</p>
+          <h3>{{ tr(selectedCountry.name) }}</h3>
+          <p class="population">{{ formatPopulation(selectedCountry.population) }} {{ t('map.people') }}</p>
         </div>
       </div>
 
       <div class="cbdc-name">
-        <h4>{{ selectedCountry.cbdcName }}</h4>
+        <h4>{{ tr(selectedCountry.cbdcName) }}</h4>
         <div class="status-badges">
           <span :class="['status-badge', selectedCountry.status]">
             {{ getStatusLabel(selectedCountry.status) }}
           </span>
           <span :class="['risk-badge', selectedCountry.riskLevel]">
-            {{ selectedCountry.riskLevel.toUpperCase() }} RISK
+            {{ t(`map.risk.${selectedCountry.riskLevel}`) }}
           </span>
         </div>
         <p v-if="selectedCountry.launchedYear" class="year">
-          {{ selectedCountry.status === 'launched' ? 'Launched' : 'Since' }}: {{ selectedCountry.launchedYear }}
+          {{ selectedCountry.status === 'launched' ? t('map.launchedIn') : t('map.since') }}: {{ selectedCountry.launchedYear }}
         </p>
       </div>
 
-      <p class="description">{{ selectedCountry.description }}</p>
+      <p class="description">{{ tr(selectedCountry.description) }}</p>
 
       <div class="section-tracker">
-        <h5>✅ Features</h5>
+        <h5>✅ {{ t('map.features') }}</h5>
         <ul>
-          <li v-for="feature in selectedCountry.features" :key="feature">{{ feature }}</li>
+          <li v-for="feature in selectedCountry.features" :key="feature">{{ tr(feature) }}</li>
         </ul>
       </div>
 
       <div class="section-tracker threats">
-        <h5>⚠️ Privacy Threats</h5>
+        <h5>⚠️ {{ t('map.threats') }}</h5>
         <ul>
-          <li v-for="threat in selectedCountry.threats" :key="threat">&nbsp;{{ threat }}</li>
+          <li v-for="threat in selectedCountry.threats" :key="threat">&nbsp;{{ tr(threat) }}</li>
         </ul>
       </div>
 
       <a v-if="selectedCountry.url" :href="selectedCountry.url" target="_blank" rel="noopener" class="official-link">
-        Official Website →
+        {{ t('map.officialSite') }} →
       </a>
     </div>
 
@@ -145,7 +145,7 @@
     <!-- Last Updated -->
     <div v-if="!loading" class="last-updated">
       <p>{{ t('map.lastUpdated') }}: {{ lastUpdated }}</p>
-      <p class="source-link">Data Source: <a href="https://cbdctracker.org/" target="_blank" rel="noopener">CBDC Tracker</a> & <a href="https://www.atlanticcouncil.org/cbdctracker/" target="_blank" rel="noopener">Atlantic Council</a></p>
+      <p class="source-link">{{ t('map.dataSource') }}: <a href="https://cbdctracker.org/" target="_blank" rel="noopener">CBDC Tracker</a> & <a href="https://www.atlanticcouncil.org/cbdctracker/" target="_blank" rel="noopener">Atlantic Council</a></p>
     </div>
   </div>
 </template>
@@ -155,6 +155,7 @@ import { ref, onMounted, onUnmounted, computed, watch } from 'vue'
 import L from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import { useI18n } from 'vue-i18n'
+import { focusRequest } from '../mapFocus'
 
 const { t, locale } = useI18n()
 
@@ -177,22 +178,37 @@ const statusColors = {
   cancelled: '#9ca3af'
 }
 
-const getStatusLabel = (status) => {
-  const labels = {
-    launched: 'Launched',
-    pilot: 'Pilot/Testing',
-    development: 'Development',
-    research: 'Research',
-    cancelled: 'Cancelled'
+const getStatusLabel = (status) => t(`map.${status}`)
+
+// "223M" in English, "223 mil." in Slovak, "223 Mio." in German
+const formatPopulation = (pop) => {
+  try {
+    return new Intl.NumberFormat(locale.value, { notation: 'compact', maximumFractionDigits: 1 }).format(pop)
+  } catch {
+    return pop.toString()
   }
-  return labels[status]
 }
 
-const formatPopulation = (pop) => {
-  if (pop >= 1000000000) return (pop / 1000000000).toFixed(1) + 'B'
-  if (pop >= 1000000) return (pop / 1000000).toFixed(1) + 'M'
-  if (pop >= 1000) return (pop / 1000).toFixed(0) + 'K'
-  return pop.toString()
+// Country texts in cbdc-data.json are English. Each other language has a dictionary
+// "English text" -> "translation" in src/locales/map/, loaded only when that language is shown.
+// A text missing from the dictionary stays in English (see scripts/check-map-i18n.mjs).
+const mapDictLoaders = import.meta.glob('../locales/map/*.json', { import: 'default' })
+const mapDict = ref({})
+const tr = (text) => mapDict.value[text] || text
+
+const loadMapDict = async (lang) => {
+  const loader = mapDictLoaders[`../locales/map/${lang}.json`]
+  let dict = {}
+  if (loader) {
+    try {
+      dict = await loader()
+    } catch (error) {
+      console.error('Error loading map translations:', error)
+    }
+  }
+  if (lang !== locale.value) return // the language changed again while loading
+  mapDict.value = dict
+  updateMarkers() // marker tooltips contain country names
 }
 
 const filteredCountries = computed(() => {
@@ -272,7 +288,6 @@ const initMap = () => {
   // Create and add scroll hint
   const hint = document.createElement('div')
   hint.className = 'scroll-hint'
-  hint.innerHTML = '🖱️ Use CTRL + scroll to zoom'
   mapContainer.value.appendChild(hint)
 
   let hintTimeout = null
@@ -286,7 +301,8 @@ const initMap = () => {
     } else {
       map.scrollWheelZoom.disable()
       
-      // Display hint
+      // Display hint (text set here so it follows the current language)
+      hint.textContent = `🖱️ ${t('map.scrollHint')}`
       hint.classList.add('show')
       if (hintTimeout) clearTimeout(hintTimeout)
       hintTimeout = setTimeout(() => {
@@ -295,9 +311,9 @@ const initMap = () => {
     }
   })
 
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    attribution: '©OpenStreetMap, ©CartoDB',
-    subdomains: 'abcd',
+  // OpenStreetMap standard tiles: no API key needed (Carto basemaps now require one)
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors',
     maxZoom: 19
   }).addTo(map)
 
@@ -325,7 +341,7 @@ const updateMarkers = () => {
     }).addTo(map)
 
     marker.on('click', () => { selectedCountry.value = country })
-    marker.bindTooltip(`<b>${country.flag} ${country.name}</b><br>${country.cbdcName}`, { direction: 'top' })
+    marker.bindTooltip(`<b>${country.flag} ${tr(country.name)}</b><br>${tr(country.cbdcName)}`, { direction: 'top' })
     markers.push(marker)
   })
 }
@@ -348,10 +364,22 @@ onUnmounted(() => {
   }
 })
 
+// Another section asked to show a country (e.g. "Show on the map" in Cases.vue)
+watch(focusRequest, (req) => {
+  const country = countries.value.find((c) => c.id === req.id)
+  if (!country) return
+  filterStatus.value = 'all'
+  selectedCountry.value = country
+  mapContainer.value?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+  if (map) map.setView([country.lat, country.lng], 4)
+})
+
 // Watch for filter changes
 watch(filterStatus, () => {
   updateMarkers()
 })
+
+watch(locale, loadMapDict, { immediate: true })
 </script>
 
 <style scoped>

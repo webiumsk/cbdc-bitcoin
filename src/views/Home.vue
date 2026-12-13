@@ -6,6 +6,7 @@
     <Comparison />
     <CBDCMap />
     <Threats />
+    <Cases />
     <NewsFeed />
     <Solution />
     <ActionPlan />
@@ -20,6 +21,7 @@ import Timeline from '../components/Timeline.vue'
 import VideoSection from '../components/VideoSection.vue'
 import Comparison from '../components/Comparison.vue'
 import Threats from '../components/Threats.vue'
+import Cases from '../components/Cases.vue'
 import NewsFeed from '../components/NewsFeed.vue'
 import CBDCMap from '../components/CBDCMap.vue'
 import Solution from '../components/Solution.vue'
